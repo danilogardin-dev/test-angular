@@ -1,0 +1,72 @@
+> nx run todos-data-access:test
+
+[?25l
+[1m[30m[46m RUN [49m[39m[22m [36mv4.1.5 [39m[90m/Users/duka/ProjetosGitHub/TestAngular/desafioPraticoAngular/libs/todos/data-access[39m
+
+[?2026h
+[1m[33m ❯ [39m[22m[30m[45m todos-data-access [49m[39m src/lib/todos.selectors.spec.ts[2m [queued][22m
+
+[2m Test Files [22m[1m[32m0 passed[39m[22m[90m (4)[39m
+[2m      Tests [22m[1m[32m0 passed[39m[22m[90m (0)[39m
+[2m   Start at [22m21:08:35
+[2m   Duration [22m405ms
+[?2026l[?2026h[K[1A[K[1A[K[1A[K[1A[K[1A[K[1A[K[1A[K
+[1m[33m ❯ [39m[22m[30m[45m todos-data-access [49m[39m src/lib/todos.effects.spec.ts[2m [queued][22m
+[1m[33m ❯ [39m[22m[30m[45m todos-data-access [49m[39m src/lib/todos.reducer.spec.ts[2m [queued][22m
+[1m[33m ❯ [39m[22m[30m[45m todos-data-access [49m[39m src/lib/todos.selectors.spec.ts[2m [queued][22m
+[1m[33m ❯ [39m[22m[30m[45m todos-data-access [49m[39m src/lib/users-data-access.spec.ts[2m 0/1[22m
+
+[2m Test Files [22m[1m[32m0 passed[39m[22m[90m (4)[39m
+[2m      Tests [22m[1m[32m0 passed[39m[22m[90m (1)[39m
+[2m   Start at [22m21:08:35
+[2m   Duration [22m919ms
+[?2026l[K[1A[K[1A[K[1A[K[1A[K[1A[K[1A[K[1A[K[1A[K[1A[K[1A[K [32m✓[39m [30m[45m todos-data-access [49m[39m src/lib/users-data-access.spec.ts [2m([22m[2m1 test[22m[2m)[22m[32m 2[2mms[22m[39m
+[90mstderr[2m | src/lib/todos.selectors.spec.ts[2m > [22m[2mtodos.selectors[2m > [22m[2mselectAllTodos[2m > [22m[2mretorna lista vazia quando state ausente (fallback)
+[22m[39m@ngrx/store: The feature name "todos" does not exist in the state, therefore createFeatureSelector cannot access it.  Be sure it is imported in a loaded module using StoreModule.forRoot('todos', ...) or StoreModule.forFeature('todos', ...).  If the default state is intended to be undefined, as is the case with router state, this development-only warning message can be ignored.
+
+[90mstderr[2m | src/lib/todos.selectors.spec.ts[2m > [22m[2mtodos.selectors[2m > [22m[2mselectLoading[2m > [22m[2mretorna false quando state ausente (fallback)
+[22m[39m@ngrx/store: The feature name "todos" does not exist in the state, therefore createFeatureSelector cannot access it.  Be sure it is imported in a loaded module using StoreModule.forRoot('todos', ...) or StoreModule.forFeature('todos', ...).  If the default state is intended to be undefined, as is the case with router state, this development-only warning message can be ignored.
+
+[90mstderr[2m | src/lib/todos.selectors.spec.ts[2m > [22m[2mtodos.selectors[2m > [22m[2mselectErro[2m > [22m[2mretorna null quando state ausente (fallback)
+[22m[39m@ngrx/store: The feature name "todos" does not exist in the state, therefore createFeatureSelector cannot access it.  Be sure it is imported in a loaded module using StoreModule.forRoot('todos', ...) or StoreModule.forFeature('todos', ...).  If the default state is intended to be undefined, as is the case with router state, this development-only warning message can be ignored.
+
+ [32m✓[39m [30m[45m todos-data-access [49m[39m src/lib/todos.reducer.spec.ts [2m([22m[2m11 tests[22m[2m)[22m[32m 6[2mms[22m[39m
+ [32m✓[39m [30m[45m todos-data-access [49m[39m src/lib/todos.selectors.spec.ts [2m([22m[2m11 tests[22m[2m)[22m[32m 6[2mms[22m[39m
+[90mstdout[2m | src/lib/todos.effects.spec.ts[2m > [22m[2mTodosEffects[2m > [22m[2mloadTodos$[2m > [22m[2mdespacha loadTodosSuccess quando a API retorna a lista
+[22m[39m[Effect] loadTodos disparado
+[Effect] HTTP retornou: [
+  { id: [33m1[39m, titulo: [32m'Tarefa 1'[39m, completo: [33mfalse[39m },
+  { id: [33m2[39m, titulo: [32m'Tarefa 2'[39m, completo: [33mtrue[39m }
+]
+
+[90mstdout[2m | src/lib/todos.effects.spec.ts[2m > [22m[2mTodosEffects[2m > [22m[2mloadTodos$[2m > [22m[2mdespacha loadTodosError quando a API falha
+[22m[39m[Effect] loadTodos disparado
+
+[90mstderr[2m | src/lib/todos.effects.spec.ts[2m > [22m[2mTodosEffects[2m > [22m[2mloadTodos$[2m > [22m[2mdespacha loadTodosError quando a API falha
+[22m[39m[Effect] erro: HttpErrorResponse {
+  headers: HttpHeaders {
+    headers: Map(0) {},
+    normalizedNames: Map(0) {},
+    lazyInit: [90mundefined[39m,
+    lazyUpdate: [1mnull[22m
+  },
+  status: [33m500[39m,
+  statusText: [32m'Internal Server Error'[39m,
+  url: [32m'http://localhost:3000/todos'[39m,
+  ok: [33mfalse[39m,
+  type: [90mundefined[39m,
+  redirected: [90mundefined[39m,
+  responseType: [90mundefined[39m,
+  name: [32m'HttpErrorResponse'[39m,
+  message: [32m'Http failure response for http://localhost:3000/todos: 500 Internal Server Error'[39m,
+  error: [32m'Server error'[39m
+}
+
+ [32m✓[39m [30m[45m todos-data-access [49m[39m src/lib/todos.effects.spec.ts [2m([22m[2m3 tests[22m[2m)[22m[32m 14[2mms[22m[39m
+
+[2m Test Files [22m [1m[32m4 passed[39m[22m[90m (4)[39m
+[2m      Tests [22m [1m[32m26 passed[39m[22m[90m (26)[39m
+[2m   Start at [22m 21:08:35
+[2m   Duration [22m 1.01s[2m (transform 1.31s, setup 1.75s, import 186ms, tests 27ms, environment 1.61s)[22m
+
+[?25h

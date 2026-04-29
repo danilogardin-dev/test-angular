@@ -1,0 +1,42 @@
+{
+  "compileOnSave": false,
+  "compilerOptions": {
+    "rootDir": ".",
+    "sourceMap": true,
+    "declaration": false,
+    "moduleResolution": "node",
+    "emitDecoratorMetadata": true,
+    "experimentalDecorators": true,
+    "importHelpers": true,
+    "target": "es2015",
+    "module": "esnext",
+    "lib": ["es2020", "dom"],
+    "skipLibCheck": true,
+    "skipDefaultLibCheck": true,
+    "paths": {
+      "@desafio-pratico-angular/users-data-access": [
+        "./libs/users/data-access/src/index.ts"
+      ],
+      "@desafio-pratico-angular/users-feature-list": [
+        "./libs/users/feature-list/src/index.ts"
+      ],
+      "@desafio-pratico-angular/users-feature-modal": [
+        "./libs/users/feature-modal/src/index.ts"
+      ],
+      "@desafio-pratico-angular/users-ui": ["./libs/users/ui/src/index.ts"],
+      "@desafio-pratico-angular/todos-data-access": [
+        "./libs/todos/data-access/src/index.ts"
+      ],
+      "@desafio-pratico-angular/todos-feature": [
+        "./libs/todos/feature/src/index.ts"
+      ],
+      "@desafio-pratico-angular/shared-util-validators": [
+        "./libs/shared/util-validators/src/index.ts"
+      ],
+      "@desafio-pratico-angular/shared-util-masks": [
+        "./libs/shared/util-masks/src/index.ts"
+      ]
+    }
+  },
+  "exclude": ["node_modules", "tmp"]
+}

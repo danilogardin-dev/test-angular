@@ -1,0 +1,36 @@
+> nx run todos-feature:test
+
+[?25l
+[1m[30m[46m RUN [49m[39m[22m [36mv4.1.5 [39m[90m/Users/duka/ProjetosGitHub/TestAngular/desafioPraticoAngular/libs/todos/feature[39m
+
+[?2026h
+[1m[33m ❯ [39m[22m[30m[43m todos-feature [49m[39m src/lib/lista-todos.component.spec.ts[2m [queued][22m
+
+[2m Test Files [22m[1m[32m0 passed[39m[22m[90m (1)[39m
+[2m      Tests [22m[1m[32m0 passed[39m[22m[90m (0)[39m
+[2m   Start at [22m21:10:25
+[2m   Duration [22m611ms
+[?2026l[?2026h[K[1A[K[1A[K[1A[K[1A[K[1A[K[1A[K[1A[K
+[1m[33m ❯ [39m[22m[30m[43m todos-feature [49m[39m src/lib/lista-todos.component.spec.ts[2m [queued][22m
+
+[2m Test Files [22m[1m[32m0 passed[39m[22m[90m (1)[39m
+[2m      Tests [22m[1m[32m0 passed[39m[22m[90m (0)[39m
+[2m   Start at [22m21:10:25
+[2m   Duration [22m913ms
+[?2026l[?2026h[K[1A[K[1A[K[1A[K[1A[K[1A[K[1A[K[1A[K
+[1m[33m ❯ [39m[22m[30m[43m todos-feature [49m[39m src/lib/lista-todos.component.spec.ts[2m 0/1[22m
+
+[2m Test Files [22m[1m[32m0 passed[39m[22m[90m (1)[39m
+[2m      Tests [22m[1m[32m0 passed[39m[22m[90m (1)[39m
+[2m   Start at [22m21:10:25
+[2m   Duration [22m1.52s
+[?2026l[K[1A[K[1A[K[1A[K[1A[K[1A[K[1A[K[1A[K [32m✓[39m [30m[43m todos-feature [49m[39m src/lib/lista-todos.component.spec.ts [2m([22m[2m1 test[22m[2m)[22m[32m 2[2mms[22m[39m
+   [32m✓[39m ListaTodosComponent (smoke test) [2m(1)[22m
+     [32m✓[39m class is defined[32m 1[2mms[22m[39m
+
+[2m Test Files [22m [1m[32m1 passed[39m[22m[90m (1)[39m
+[2m      Tests [22m [1m[32m1 passed[39m[22m[90m (1)[39m
+[2m   Start at [22m 21:10:25
+[2m   Duration [22m 1.61s[2m (transform 568ms, setup 652ms, import 309ms, tests 2ms, environment 517ms)[22m
+
+[?25h

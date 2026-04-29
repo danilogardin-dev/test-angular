@@ -1,0 +1,877 @@
+{
+  "version": "6.0",
+  "nxVersion": "22.7.1",
+  "pathMappings": {
+    "@desafio-pratico-angular/users-data-access": [
+      "./libs/users/data-access/src/index.ts"
+    ],
+    "@desafio-pratico-angular/users-feature-list": [
+      "./libs/users/feature-list/src/index.ts"
+    ],
+    "@desafio-pratico-angular/users-feature-modal": [
+      "./libs/users/feature-modal/src/index.ts"
+    ],
+    "@desafio-pratico-angular/users-ui": [
+      "./libs/users/ui/src/index.ts"
+    ],
+    "@desafio-pratico-angular/todos-data-access": [
+      "./libs/todos/data-access/src/index.ts"
+    ],
+    "@desafio-pratico-angular/todos-feature": [
+      "./libs/todos/feature/src/index.ts"
+    ],
+    "@desafio-pratico-angular/shared-util-validators": [
+      "./libs/shared/util-validators/src/index.ts"
+    ],
+    "@desafio-pratico-angular/shared-util-masks": [
+      "./libs/shared/util-masks/src/index.ts"
+    ]
+  },
+  "nxJsonPlugins": [],
+  "fileMap": {
+    "nonProjectFiles": [
+      {
+        "file": "package.json",
+        "hash": "2627188010135336477"
+      },
+      {
+        "file": "vitest.workspace.ts",
+        "hash": "4665328684042819579"
+      },
+      {
+        "file": "package-lock.json",
+        "hash": "9884789120396725615"
+      },
+      {
+        "file": "tsconfig.base.json",
+        "hash": "12012566392036640239"
+      },
+      {
+        "file": ".editorconfig",
+        "hash": "5443105041930014821"
+      },
+      {
+        "file": "README.md",
+        "hash": "11675553136992598539"
+      },
+      {
+        "file": "nx.json",
+        "hash": "8943057424913245902"
+      },
+      {
+        "file": "eslint.config.mjs",
+        "hash": "7566070839603645918"
+      },
+      {
+        "file": ".prettierignore",
+        "hash": "5407418692668764289"
+      },
+      {
+        "file": "mock-api/db.json",
+        "hash": "6537820974445984237"
+      },
+      {
+        "file": ".prettierrc",
+        "hash": "16267754514737964994"
+      },
+      {
+        "file": ".gitignore",
+        "hash": "7426631100112488020"
+      },
+      {
+        "file": ".vscode/extensions.json",
+        "hash": "16884713733442577066"
+      }
+    ],
+    "projectFileMap": {
+      "shared-util-validators": [
+        {
+          "file": "libs/shared/util-validators/README.md",
+          "hash": "611405950006749164"
+        },
+        {
+          "file": "libs/shared/util-validators/eslint.config.mjs",
+          "hash": "10762669354477532035",
+          "deps": [
+            "npm:@nx/eslint-plugin"
+          ]
+        },
+        {
+          "file": "libs/shared/util-validators/project.json",
+          "hash": "2792983984785299526"
+        },
+        {
+          "file": "libs/shared/util-validators/src/index.ts",
+          "hash": "13155586577749154935"
+        },
+        {
+          "file": "libs/shared/util-validators/src/lib/cpf.validator.spec.ts",
+          "hash": "5648832246335639783",
+          "deps": [
+            "npm:vitest",
+            "npm:@angular/forms"
+          ]
+        },
+        {
+          "file": "libs/shared/util-validators/src/lib/cpf.validator.ts",
+          "hash": "8726055592611613448",
+          "deps": [
+            "npm:@angular/forms"
+          ]
+        },
+        {
+          "file": "libs/shared/util-validators/src/lib/telefone.validator.spec.ts",
+          "hash": "15029538797754385633",
+          "deps": [
+            "npm:vitest",
+            "npm:@angular/forms"
+          ]
+        },
+        {
+          "file": "libs/shared/util-validators/src/lib/telefone.validator.ts",
+          "hash": "12247761576566956182",
+          "deps": [
+            "npm:@angular/forms"
+          ]
+        },
+        {
+          "file": "libs/shared/util-validators/src/test-setup.ts",
+          "hash": "5201386931146563638",
+          "deps": [
+            "npm:@angular/compiler",
+            "npm:@analogjs/vitest-angular"
+          ]
+        },
+        {
+          "file": "libs/shared/util-validators/tsconfig.json",
+          "hash": "1973382141025117759"
+        },
+        {
+          "file": "libs/shared/util-validators/tsconfig.lib.json",
+          "hash": "1317626009648939439"
+        },
+        {
+          "file": "libs/shared/util-validators/tsconfig.spec.json",
+          "hash": "5958551803246193814"
+        },
+        {
+          "file": "libs/shared/util-validators/vite.config.mts",
+          "hash": "17541820469716184669",
+          "deps": [
+            "npm:vite",
+            "npm:@analogjs/vite-plugin-angular",
+            "npm:@nx/vite"
+          ]
+        }
+      ],
+      "users-ui": [
+        {
+          "file": "libs/users/ui/README.md",
+          "hash": "2203416746471118107"
+        },
+        {
+          "file": "libs/users/ui/eslint.config.mjs",
+          "hash": "10762669354477532035",
+          "deps": [
+            "npm:@nx/eslint-plugin"
+          ]
+        },
+        {
+          "file": "libs/users/ui/project.json",
+          "hash": "855458271095586596"
+        },
+        {
+          "file": "libs/users/ui/src/index.ts",
+          "hash": "15723659788701664755"
+        },
+        {
+          "file": "libs/users/ui/src/lib/card-usuario.component.html",
+          "hash": "6425223302988137073"
+        },
+        {
+          "file": "libs/users/ui/src/lib/card-usuario.component.scss",
+          "hash": "10852064813018780093"
+        },
+        {
+          "file": "libs/users/ui/src/lib/card-usuario.component.spec.ts",
+          "hash": "1559227939052092070",
+          "deps": [
+            "npm:vitest",
+            "npm:@angular/core",
+            "users-data-access"
+          ]
+        },
+        {
+          "file": "libs/users/ui/src/lib/card-usuario.component.ts",
+          "hash": "7640074366734430536",
+          "deps": [
+            "npm:@angular/core",
+            "npm:@angular/material",
+            "users-data-access"
+          ]
+        },
+        {
+          "file": "libs/users/ui/src/test-setup.ts",
+          "hash": "5201386931146563638",
+          "deps": [
+            "npm:@angular/compiler",
+            "npm:@analogjs/vitest-angular"
+          ]
+        },
+        {
+          "file": "libs/users/ui/tsconfig.json",
+          "hash": "1973382141025117759"
+        },
+        {
+          "file": "libs/users/ui/tsconfig.lib.json",
+          "hash": "1317626009648939439"
+        },
+        {
+          "file": "libs/users/ui/tsconfig.spec.json",
+          "hash": "5958551803246193814"
+        },
+        {
+          "file": "libs/users/ui/vite.config.mts",
+          "hash": "2372878460591106102",
+          "deps": [
+            "npm:vite",
+            "npm:@analogjs/vite-plugin-angular",
+            "npm:@nx/vite"
+          ]
+        }
+      ],
+      "shell": [
+        {
+          "file": "apps/shell/eslint.config.mjs",
+          "hash": "11999635802406141026",
+          "deps": [
+            "npm:@nx/eslint-plugin"
+          ]
+        },
+        {
+          "file": "apps/shell/project.json",
+          "hash": "17673591112948701280"
+        },
+        {
+          "file": "apps/shell/public/favicon.ico",
+          "hash": "9303420814833116677"
+        },
+        {
+          "file": "apps/shell/src/app/app.config.ts",
+          "hash": "13663183600460599787",
+          "deps": [
+            "npm:@angular/core",
+            "npm:@angular/router",
+            "npm:@angular/common",
+            "npm:@angular/platform-browser",
+            "npm:@ngrx/store",
+            "npm:@ngrx/effects",
+            "npm:@ngrx/store-devtools"
+          ]
+        },
+        {
+          "file": "apps/shell/src/app/app.html",
+          "hash": "7038850332591559347"
+        },
+        {
+          "file": "apps/shell/src/app/app.routes.ts",
+          "hash": "1222996169464572279",
+          "deps": [
+            "npm:@angular/router",
+            "npm:@ngrx/store",
+            "npm:@ngrx/effects",
+            "todos-data-access",
+            [
+              "todos-feature",
+              "dynamic"
+            ],
+            [
+              "users-feature-list",
+              "dynamic"
+            ]
+          ]
+        },
+        {
+          "file": "apps/shell/src/app/app.scss",
+          "hash": "13796818176541702294"
+        },
+        {
+          "file": "apps/shell/src/app/app.spec.ts",
+          "hash": "4028465246668139982",
+          "deps": [
+            "npm:@angular/core",
+            "npm:@angular/router"
+          ]
+        },
+        {
+          "file": "apps/shell/src/app/app.ts",
+          "hash": "16711975604282326409",
+          "deps": [
+            "npm:@angular/core",
+            "npm:@angular/router",
+            "npm:@angular/material"
+          ]
+        },
+        {
+          "file": "apps/shell/src/index.html",
+          "hash": "16294269976084789561"
+        },
+        {
+          "file": "apps/shell/src/main.ts",
+          "hash": "3314327030169821486",
+          "deps": [
+            "npm:@angular/platform-browser"
+          ]
+        },
+        {
+          "file": "apps/shell/src/styles.scss",
+          "hash": "9821986934104668247"
+        },
+        {
+          "file": "apps/shell/tsconfig.app.json",
+          "hash": "18236407445202082987"
+        },
+        {
+          "file": "apps/shell/tsconfig.json",
+          "hash": "16004134237605501702"
+        },
+        {
+          "file": "apps/shell/tsconfig.spec.json",
+          "hash": "13919890687900665478"
+        }
+      ],
+      "users-feature-list": [
+        {
+          "file": "libs/users/feature-list/README.md",
+          "hash": "9382019223327504118"
+        },
+        {
+          "file": "libs/users/feature-list/eslint.config.mjs",
+          "hash": "10762669354477532035",
+          "deps": [
+            "npm:@nx/eslint-plugin"
+          ]
+        },
+        {
+          "file": "libs/users/feature-list/project.json",
+          "hash": "15905165625552586052"
+        },
+        {
+          "file": "libs/users/feature-list/src/index.ts",
+          "hash": "14727856550077559647"
+        },
+        {
+          "file": "libs/users/feature-list/src/lib/lista-usuarios.component.html",
+          "hash": "1885235615028452731"
+        },
+        {
+          "file": "libs/users/feature-list/src/lib/lista-usuarios.component.scss",
+          "hash": "4280003941645017786"
+        },
+        {
+          "file": "libs/users/feature-list/src/lib/lista-usuarios.component.spec.ts",
+          "hash": "6474263775799249990",
+          "deps": [
+            "npm:vitest",
+            "npm:@angular/core",
+            "npm:@angular/platform-browser",
+            "npm:@angular/material",
+            "users-data-access"
+          ]
+        },
+        {
+          "file": "libs/users/feature-list/src/lib/lista-usuarios.component.ts",
+          "hash": "6927098393132616143",
+          "deps": [
+            "npm:@angular/core",
+            "npm:@angular/forms",
+            "npm:@angular/common",
+            "npm:@angular/material",
+            "npm:rxjs",
+            "users-data-access",
+            "users-ui",
+            [
+              "users-feature-modal",
+              "dynamic"
+            ]
+          ]
+        },
+        {
+          "file": "libs/users/feature-list/src/test-setup.ts",
+          "hash": "5201386931146563638",
+          "deps": [
+            "npm:@angular/compiler",
+            "npm:@analogjs/vitest-angular"
+          ]
+        },
+        {
+          "file": "libs/users/feature-list/tsconfig.json",
+          "hash": "1973382141025117759"
+        },
+        {
+          "file": "libs/users/feature-list/tsconfig.lib.json",
+          "hash": "1317626009648939439"
+        },
+        {
+          "file": "libs/users/feature-list/tsconfig.spec.json",
+          "hash": "5958551803246193814"
+        },
+        {
+          "file": "libs/users/feature-list/vite.config.mts",
+          "hash": "5730017173933735285",
+          "deps": [
+            "npm:vite",
+            "npm:@analogjs/vite-plugin-angular",
+            "npm:@nx/vite"
+          ]
+        }
+      ],
+      "todos-feature": [
+        {
+          "file": "libs/todos/feature/README.md",
+          "hash": "8504911999552279820"
+        },
+        {
+          "file": "libs/todos/feature/eslint.config.mjs",
+          "hash": "10762669354477532035",
+          "deps": [
+            "npm:@nx/eslint-plugin"
+          ]
+        },
+        {
+          "file": "libs/todos/feature/project.json",
+          "hash": "17488816828626176695"
+        },
+        {
+          "file": "libs/todos/feature/src/index.ts",
+          "hash": "8617821040300358910"
+        },
+        {
+          "file": "libs/todos/feature/src/lib/lista-todos.component.html",
+          "hash": "1968689136988177915"
+        },
+        {
+          "file": "libs/todos/feature/src/lib/lista-todos.component.scss",
+          "hash": "12119481941177857599"
+        },
+        {
+          "file": "libs/todos/feature/src/lib/lista-todos.component.spec.ts",
+          "hash": "14095978322984752409",
+          "deps": [
+            "npm:vitest",
+            "npm:@angular/core",
+            "npm:@angular/platform-browser",
+            "npm:@ngrx/store",
+            "todos-data-access"
+          ]
+        },
+        {
+          "file": "libs/todos/feature/src/lib/lista-todos.component.ts",
+          "hash": "76929692726715292",
+          "deps": [
+            "npm:@angular/core",
+            "npm:@angular/common",
+            "npm:@ngrx/store",
+            "npm:@angular/material",
+            "todos-data-access"
+          ]
+        },
+        {
+          "file": "libs/todos/feature/src/test-setup.ts",
+          "hash": "5201386931146563638",
+          "deps": [
+            "npm:@angular/compiler",
+            "npm:@analogjs/vitest-angular"
+          ]
+        },
+        {
+          "file": "libs/todos/feature/tsconfig.json",
+          "hash": "1973382141025117759"
+        },
+        {
+          "file": "libs/todos/feature/tsconfig.lib.json",
+          "hash": "1317626009648939439"
+        },
+        {
+          "file": "libs/todos/feature/tsconfig.spec.json",
+          "hash": "5958551803246193814"
+        },
+        {
+          "file": "libs/todos/feature/vite.config.mts",
+          "hash": "8821119590751094680",
+          "deps": [
+            "npm:vite",
+            "npm:@analogjs/vite-plugin-angular",
+            "npm:@nx/vite"
+          ]
+        }
+      ],
+      "users-data-access": [
+        {
+          "file": "libs/users/data-access/README.md",
+          "hash": "11000100551003598399"
+        },
+        {
+          "file": "libs/users/data-access/eslint.config.mjs",
+          "hash": "10762669354477532035",
+          "deps": [
+            "npm:@nx/eslint-plugin"
+          ]
+        },
+        {
+          "file": "libs/users/data-access/project.json",
+          "hash": "15728538075297937597"
+        },
+        {
+          "file": "libs/users/data-access/src/index.ts",
+          "hash": "7879183729345661940"
+        },
+        {
+          "file": "libs/users/data-access/src/lib/usuario.model.ts",
+          "hash": "17729777710364438226"
+        },
+        {
+          "file": "libs/users/data-access/src/lib/usuarios.service.spec.ts",
+          "hash": "2076982802871839231",
+          "deps": [
+            "npm:vitest",
+            "npm:@angular/core",
+            "npm:@angular/common"
+          ]
+        },
+        {
+          "file": "libs/users/data-access/src/lib/usuarios.service.ts",
+          "hash": "14207645466769670071",
+          "deps": [
+            "npm:@angular/common",
+            "npm:@angular/core",
+            "npm:rxjs"
+          ]
+        },
+        {
+          "file": "libs/users/data-access/src/lib/usuarios.store.spec.ts",
+          "hash": "1318831222441978465",
+          "deps": [
+            "npm:vitest",
+            "npm:@angular/core",
+            "npm:rxjs"
+          ]
+        },
+        {
+          "file": "libs/users/data-access/src/lib/usuarios.store.ts",
+          "hash": "17107893071657805834",
+          "deps": [
+            "npm:@angular/core",
+            "npm:rxjs"
+          ]
+        },
+        {
+          "file": "libs/users/data-access/src/test-setup.ts",
+          "hash": "5201386931146563638",
+          "deps": [
+            "npm:@angular/compiler",
+            "npm:@analogjs/vitest-angular"
+          ]
+        },
+        {
+          "file": "libs/users/data-access/tsconfig.json",
+          "hash": "1973382141025117759"
+        },
+        {
+          "file": "libs/users/data-access/tsconfig.lib.json",
+          "hash": "1317626009648939439"
+        },
+        {
+          "file": "libs/users/data-access/tsconfig.spec.json",
+          "hash": "5958551803246193814"
+        },
+        {
+          "file": "libs/users/data-access/vite.config.mts",
+          "hash": "929720525460919571",
+          "deps": [
+            "npm:vite",
+            "npm:@analogjs/vite-plugin-angular",
+            "npm:@nx/vite"
+          ]
+        }
+      ],
+      "users-feature-modal": [
+        {
+          "file": "libs/users/feature-modal/README.md",
+          "hash": "8833497519429853588"
+        },
+        {
+          "file": "libs/users/feature-modal/eslint.config.mjs",
+          "hash": "10762669354477532035",
+          "deps": [
+            "npm:@nx/eslint-plugin"
+          ]
+        },
+        {
+          "file": "libs/users/feature-modal/project.json",
+          "hash": "2338977142314920960"
+        },
+        {
+          "file": "libs/users/feature-modal/src/index.ts",
+          "hash": "2964130447426626303"
+        },
+        {
+          "file": "libs/users/feature-modal/src/lib/modal-usuario.component.html",
+          "hash": "6240048635835738924"
+        },
+        {
+          "file": "libs/users/feature-modal/src/lib/modal-usuario.component.scss",
+          "hash": "17159247951701326545"
+        },
+        {
+          "file": "libs/users/feature-modal/src/lib/modal-usuario.component.spec.ts",
+          "hash": "7783823990441697236",
+          "deps": [
+            "npm:vitest",
+            "npm:@angular/core",
+            "npm:@angular/platform-browser",
+            "npm:@angular/material",
+            "users-data-access"
+          ]
+        },
+        {
+          "file": "libs/users/feature-modal/src/lib/modal-usuario.component.ts",
+          "hash": "228567453593213413",
+          "deps": [
+            "npm:@angular/core",
+            "npm:@angular/forms",
+            "npm:@angular/common",
+            "npm:@angular/material",
+            "users-data-access",
+            "shared-util-validators",
+            "shared-util-masks"
+          ]
+        },
+        {
+          "file": "libs/users/feature-modal/src/test-setup.ts",
+          "hash": "5201386931146563638",
+          "deps": [
+            "npm:@angular/compiler",
+            "npm:@analogjs/vitest-angular"
+          ]
+        },
+        {
+          "file": "libs/users/feature-modal/tsconfig.json",
+          "hash": "1973382141025117759"
+        },
+        {
+          "file": "libs/users/feature-modal/tsconfig.lib.json",
+          "hash": "1317626009648939439"
+        },
+        {
+          "file": "libs/users/feature-modal/tsconfig.spec.json",
+          "hash": "5958551803246193814"
+        },
+        {
+          "file": "libs/users/feature-modal/vite.config.mts",
+          "hash": "8655202768150684972",
+          "deps": [
+            "npm:vite",
+            "npm:@analogjs/vite-plugin-angular",
+            "npm:@nx/vite"
+          ]
+        }
+      ],
+      "todos-data-access": [
+        {
+          "file": "libs/todos/data-access/README.md",
+          "hash": "4471007704378782125"
+        },
+        {
+          "file": "libs/todos/data-access/eslint.config.mjs",
+          "hash": "10762669354477532035",
+          "deps": [
+            "npm:@nx/eslint-plugin"
+          ]
+        },
+        {
+          "file": "libs/todos/data-access/project.json",
+          "hash": "5059074732228543806"
+        },
+        {
+          "file": "libs/todos/data-access/src/index.ts",
+          "hash": "640559870901720835"
+        },
+        {
+          "file": "libs/todos/data-access/src/lib/todo.model.ts",
+          "hash": "16878496140765814199"
+        },
+        {
+          "file": "libs/todos/data-access/src/lib/todos.actions.ts",
+          "hash": "3601627604752752377",
+          "deps": [
+            "npm:@ngrx/store"
+          ]
+        },
+        {
+          "file": "libs/todos/data-access/src/lib/todos.effects.spec.ts",
+          "hash": "4899886322150678764",
+          "deps": [
+            "npm:vitest",
+            "npm:@angular/core",
+            "npm:@angular/common",
+            "npm:@ngrx/effects",
+            "npm:rxjs"
+          ]
+        },
+        {
+          "file": "libs/todos/data-access/src/lib/todos.effects.ts",
+          "hash": "2130887237342570346",
+          "deps": [
+            "npm:@angular/common",
+            "npm:@angular/core",
+            "npm:@ngrx/effects",
+            "npm:rxjs"
+          ]
+        },
+        {
+          "file": "libs/todos/data-access/src/lib/todos.reducer.spec.ts",
+          "hash": "12150733704043760165",
+          "deps": [
+            "npm:vitest"
+          ]
+        },
+        {
+          "file": "libs/todos/data-access/src/lib/todos.reducer.ts",
+          "hash": "15155362314790146731",
+          "deps": [
+            "npm:@ngrx/store"
+          ]
+        },
+        {
+          "file": "libs/todos/data-access/src/lib/todos.selectors.spec.ts",
+          "hash": "14802834867567710431",
+          "deps": [
+            "npm:vitest"
+          ]
+        },
+        {
+          "file": "libs/todos/data-access/src/lib/todos.selectors.ts",
+          "hash": "5683429107549055458",
+          "deps": [
+            "npm:@ngrx/store"
+          ]
+        },
+        {
+          "file": "libs/todos/data-access/src/test-setup.ts",
+          "hash": "5201386931146563638",
+          "deps": [
+            "npm:@angular/compiler",
+            "npm:@analogjs/vitest-angular"
+          ]
+        },
+        {
+          "file": "libs/todos/data-access/tsconfig.json",
+          "hash": "1973382141025117759"
+        },
+        {
+          "file": "libs/todos/data-access/tsconfig.lib.json",
+          "hash": "1317626009648939439"
+        },
+        {
+          "file": "libs/todos/data-access/tsconfig.spec.json",
+          "hash": "5958551803246193814"
+        },
+        {
+          "file": "libs/todos/data-access/vite.config.mts",
+          "hash": "12615320629777397227",
+          "deps": [
+            "npm:vite",
+            "npm:@analogjs/vite-plugin-angular",
+            "npm:@nx/vite"
+          ]
+        }
+      ],
+      "shared-util-masks": [
+        {
+          "file": "libs/shared/util-masks/README.md",
+          "hash": "4486834373470971574"
+        },
+        {
+          "file": "libs/shared/util-masks/eslint.config.mjs",
+          "hash": "10762669354477532035",
+          "deps": [
+            "npm:@nx/eslint-plugin"
+          ]
+        },
+        {
+          "file": "libs/shared/util-masks/project.json",
+          "hash": "17089678930475208215"
+        },
+        {
+          "file": "libs/shared/util-masks/src/index.ts",
+          "hash": "13619172956767791008"
+        },
+        {
+          "file": "libs/shared/util-masks/src/lib/cpf-mask.directive.spec.ts",
+          "hash": "13412055262360537855",
+          "deps": [
+            "npm:vitest",
+            "npm:@angular/core",
+            "npm:@angular/forms"
+          ]
+        },
+        {
+          "file": "libs/shared/util-masks/src/lib/cpf-mask.directive.ts",
+          "hash": "3070303756429380258",
+          "deps": [
+            "npm:@angular/core",
+            "npm:@angular/forms"
+          ]
+        },
+        {
+          "file": "libs/shared/util-masks/src/lib/telefone-mask.directive.spec.ts",
+          "hash": "18275292212986423443",
+          "deps": [
+            "npm:vitest",
+            "npm:@angular/core",
+            "npm:@angular/forms"
+          ]
+        },
+        {
+          "file": "libs/shared/util-masks/src/lib/telefone-mask.directive.ts",
+          "hash": "3001564756554147096",
+          "deps": [
+            "npm:@angular/core",
+            "npm:@angular/forms"
+          ]
+        },
+        {
+          "file": "libs/shared/util-masks/src/test-setup.ts",
+          "hash": "5201386931146563638",
+          "deps": [
+            "npm:@angular/compiler",
+            "npm:@analogjs/vitest-angular"
+          ]
+        },
+        {
+          "file": "libs/shared/util-masks/tsconfig.json",
+          "hash": "1973382141025117759"
+        },
+        {
+          "file": "libs/shared/util-masks/tsconfig.lib.json",
+          "hash": "1317626009648939439"
+        },
+        {
+          "file": "libs/shared/util-masks/tsconfig.spec.json",
+          "hash": "5958551803246193814"
+        },
+        {
+          "file": "libs/shared/util-masks/vite.config.mts",
+          "hash": "12258778342271406660",
+          "deps": [
+            "npm:vite",
+            "npm:@analogjs/vite-plugin-angular",
+            "npm:@nx/vite"
+          ]
+        }
+      ]
+    }
+  },
+  "externalNodesHash": "5915024896038960145"
+}

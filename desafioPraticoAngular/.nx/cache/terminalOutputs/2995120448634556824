@@ -1,0 +1,79 @@
+> nx run users-feature-modal:test
+
+[?25l
+[1m[30m[46m RUN [49m[39m[22m [36mv4.1.5 [39m[90m/Users/duka/ProjetosGitHub/TestAngular/desafioPraticoAngular/libs/users/feature-modal[39m
+
+[?2026h
+[2m Test Files [22m[1m[32m0 passed[39m[22m[90m (1)[39m
+[2m      Tests [22m[1m[32m0 passed[39m[22m[90m (0)[39m
+[2m   Start at [22m22:09:02
+[2m   Duration [22m923ms
+[?2026l[?2026h[K[1A[K[1A[K[1A[K[1A[K[1A[K
+[1m[33m ❯ [39m[22m[30m[43m users-feature-modal [49m[39m src/lib/modal-usuario.component.spec.ts[2m [queued][22m
+
+[2m Test Files [22m[1m[32m0 passed[39m[22m[90m (1)[39m
+[2m      Tests [22m[1m[32m0 passed[39m[22m[90m (0)[39m
+[2m   Start at [22m22:09:02
+[2m   Duration [22m1.94s
+[?2026l[?2026h[K[1A[K[1A[K[1A[K[1A[K[1A[K[1A[K[1A[K
+[1m[33m ❯ [39m[22m[30m[43m users-feature-modal [49m[39m src/lib/modal-usuario.component.spec.ts[2m 0/15[22m
+
+[2m Test Files [22m[1m[32m0 passed[39m[22m[90m (1)[39m
+[2m      Tests [22m[1m[32m0 passed[39m[22m[90m (15)[39m
+[2m   Start at [22m22:09:02
+[2m   Duration [22m2.50s
+[?2026l[?2026h[K[1A[K[1A[K[1A[K[1A[K[1A[K[1A[K[1A[K
+[1m[33m ❯ [39m[22m[30m[43m users-feature-modal [49m[39m src/lib/modal-usuario.component.spec.ts[2m 1/15[22m
+
+[2m Test Files [22m[1m[32m0 passed[39m[22m[90m (1)[39m
+[2m      Tests [22m[1m[32m1 passed[39m[22m[90m (15)[39m
+[2m   Start at [22m22:09:02
+[2m   Duration [22m2.81s
+[?2026l[?2026h[K[1A[K[1A[K[1A[K[1A[K[1A[K[1A[K[1A[K
+[1m[33m ❯ [39m[22m[30m[43m users-feature-modal [49m[39m src/lib/modal-usuario.component.spec.ts[2m 2/15[22m
+
+[2m Test Files [22m[1m[32m0 passed[39m[22m[90m (1)[39m
+[2m      Tests [22m[1m[32m2 passed[39m[22m[90m (15)[39m
+[2m   Start at [22m22:09:02
+[2m   Duration [22m2.91s
+[?2026l[?2026h[K[1A[K[1A[K[1A[K[1A[K[1A[K[1A[K[1A[K
+[1m[33m ❯ [39m[22m[30m[43m users-feature-modal [49m[39m src/lib/modal-usuario.component.spec.ts[2m 6/15[22m
+
+[2m Test Files [22m[1m[32m0 passed[39m[22m[90m (1)[39m
+[2m      Tests [22m[1m[32m6 passed[39m[22m[90m (15)[39m
+[2m   Start at [22m22:09:02
+[2m   Duration [22m3.11s
+[?2026l[?2026h[K[1A[K[1A[K[1A[K[1A[K[1A[K[1A[K[1A[K
+[1m[33m ❯ [39m[22m[30m[43m users-feature-modal [49m[39m src/lib/modal-usuario.component.spec.ts[2m 13/15[22m
+
+[2m Test Files [22m[1m[32m0 passed[39m[22m[90m (1)[39m
+[2m      Tests [22m[1m[32m13 passed[39m[22m[90m (15)[39m
+[2m   Start at [22m22:09:02
+[2m   Duration [22m3.21s
+[?2026l[K[1A[K[1A[K[1A[K[1A[K[1A[K[1A[K[1A[K [32m✓[39m [30m[43m users-feature-modal [49m[39m src/lib/modal-usuario.component.spec.ts [2m([22m[2m15 tests[22m[2m)[22m[33m 726[2mms[22m[39m
+   [32m✓[39m ModalUsuarioComponent [2m(15)[22m
+     [32m✓[39m modo cadastro (sem dados) [2m(6)[22m
+       [32m✓[39m inicia em modo cadastro[32m 218[2mms[22m[39m
+       [32m✓[39m form começa inválido[32m 57[2mms[22m[39m
+       [32m✓[39m form fica válido com dados corretos[32m 61[2mms[22m[39m
+       [32m✓[39m salvar() chama store.criar e fecha dialog[32m 43[2mms[22m[39m
+       [32m✓[39m salvar() com form inválido NÃO chama store nem fecha dialog[32m 37[2mms[22m[39m
+       [32m✓[39m cancelar() fecha dialog sem salvar[32m 40[2mms[22m[39m
+     [32m✓[39m modo edição (com dados) [2m(4)[22m
+       [32m✓[39m inicia em modo edição[32m 39[2mms[22m[39m
+       [32m✓[39m preenche o form com os dados do usuário (CPF e telefone formatados)[32m 35[2mms[22m[39m
+       [32m✓[39m form começa válido com dados existentes[32m 35[2mms[22m[39m
+       [32m✓[39m salvar() chama store.atualizar com id e novos dados[32m 31[2mms[22m[39m
+     [32m✓[39m mensagens de erro [2m(5)[22m
+       [32m✓[39m mostra "Campo obrigatório" para campo vazio touched[32m 23[2mms[22m[39m
+       [32m✓[39m mostra "Email inválido" para email mal formatado[32m 23[2mms[22m[39m
+       [32m✓[39m mostra "CPF inválido" para CPF com dígitos errados[32m 23[2mms[22m[39m
+       [32m✓[39m mostra "Telefone inválido" para telefone curto[32m 22[2mms[22m[39m
+       [32m✓[39m retorna null se campo não foi touched[32m 39[2mms[22m[39m
+
+[2m Test Files [22m [1m[32m1 passed[39m[22m[90m (1)[39m
+[2m      Tests [22m [1m[32m15 passed[39m[22m[90m (15)[39m
+[2m   Start at [22m 22:09:02
+[2m   Duration [22m 3.32s[2m (transform 913ms, setup 1.08s, import 454ms, tests 726ms, environment 827ms)[22m
+
+[?25h

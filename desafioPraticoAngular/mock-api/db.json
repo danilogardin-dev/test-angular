@@ -1,0 +1,53 @@
+{
+  "usuarios": [
+    {
+      "id": 1,
+      "nome": "Ana Silva",
+      "email": "ana@example.com",
+      "cpf": "12345678901",
+      "telefone": "11987654321",
+      "tipoTelefone": "celular"
+    },
+    {
+      "id": 2,
+      "nome": "Bruno Costa",
+      "email": "bruno@example.com",
+      "cpf": "98765432100",
+      "telefone": "1133334444",
+      "tipoTelefone": "fixo"
+    },
+    {
+      "id": 3,
+      "nome": "Carla Souza",
+      "email": "carla@example.com",
+      "cpf": "11122233344",
+      "telefone": "11988887777",
+      "tipoTelefone": "celular"
+    },
+    {
+      "email": "anaclara@teste.com",
+      "nome": "Ana Clara",
+      "cpf": "01937191001",
+      "telefone": "11911111111",
+      "tipoTelefone": "celular",
+      "id": 4
+    }
+  ],
+  "todos": [
+    {
+      "id": 1,
+      "titulo": "Comprar pão",
+      "completo": false
+    },
+    {
+      "id": 2,
+      "titulo": "Estudar Angular 21",
+      "completo": true
+    },
+    {
+      "id": 3,
+      "titulo": "Escrever testes",
+      "completo": false
+    }
+  ]
+}

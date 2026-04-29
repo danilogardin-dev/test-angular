@@ -1,0 +1,68 @@
+<h2 mat-dialog-title class="modal-titulo">
+  {{ modoEdicao ? 'Editar usuário' : 'Adicionar novo usuário' }}
+</h2>
+
+<mat-dialog-content class="modal-conteudo">
+  <form [formGroup]="form" class="modal-form" (ngSubmit)="salvar()">
+    <mat-form-field appearance="outline" class="modal-campo modal-campo--full">
+      <mat-label>Usuário (e-mail) *</mat-label>
+      <input matInput type="email" formControlName="email" autocomplete="email" />
+      @if (getErroMensagem('email'); as msg) {
+        <mat-error>{{ msg }}</mat-error>
+      }
+    </mat-form-field>
+
+    <mat-form-field appearance="outline" class="modal-campo modal-campo--full">
+      <mat-label>Nome completo *</mat-label>
+      <input matInput type="text" formControlName="nome" autocomplete="name" />
+      @if (getErroMensagem('nome'); as msg) {
+        <mat-error>{{ msg }}</mat-error>
+      }
+    </mat-form-field>
+
+    <div class="modal-linha">
+      <mat-form-field appearance="outline" class="modal-campo modal-campo--cpf">
+        <mat-label>CPF *</mat-label>
+        <input matInput type="text" formControlName="cpf" maxlength="14" libCpfMask />
+        @if (getErroMensagem('cpf'); as msg) {
+          <mat-error>{{ msg }}</mat-error>
+        }
+      </mat-form-field>
+
+      <mat-form-field appearance="outline" class="modal-campo modal-campo--telefone">
+        <mat-label>Número do telefone *</mat-label>
+        <input matInput type="text" formControlName="telefone" maxlength="15" libTelefoneMask />
+        @if (getErroMensagem('telefone'); as msg) {
+          <mat-error>{{ msg }}</mat-error>
+        }
+      </mat-form-field>
+
+      <mat-form-field appearance="outline" class="modal-campo modal-campo--tipo">
+        <mat-label>Tipo</mat-label>
+        <mat-select formControlName="tipoTelefone">
+          <mat-option value="celular">CELULAR</mat-option>
+          <mat-option value="fixo">FIXO</mat-option>
+        </mat-select>
+      </mat-form-field>
+    </div>
+
+    @if (!modoEdicao) {
+      <p class="modal-aviso">
+        O usuário receberá uma senha provisória para acesso ao sistema por SMS.
+      </p>
+    }
+  </form>
+</mat-dialog-content>
+
+<mat-dialog-actions align="end" class="modal-acoes">
+  <button mat-button type="button" (click)="cancelar()">Cancelar</button>
+  <button
+    mat-flat-button
+    color="primary"
+    type="button"
+    (click)="salvar()"
+    [disabled]="form.invalid"
+  >
+    SALVAR
+  </button>
+</mat-dialog-actions>

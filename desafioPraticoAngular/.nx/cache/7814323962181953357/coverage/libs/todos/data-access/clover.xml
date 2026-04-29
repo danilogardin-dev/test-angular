@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<coverage generated="1777421327410" clover="3.2.0">
+  <project timestamp="1777421327410" name="All files">
+    <metrics statements="26" coveredstatements="26" conditionals="6" coveredconditionals="5" methods="22" coveredmethods="22" elements="54" coveredelements="53" complexity="0" loc="26" ncloc="26" packages="1" files="4" classes="4"/>
+    <file name="todos.actions.ts" path="/Users/duka/ProjetosGitHub/TestAngular/desafioPraticoAngular/libs/todos/data-access/src/lib/todos.actions.ts">
+      <metrics statements="1" coveredstatements="1" conditionals="0" coveredconditionals="0" methods="0" coveredmethods="0"/>
+      <line num="2" count="3" type="stmt"/>
+    </file>
+    <file name="todos.effects.ts" path="/Users/duka/ProjetosGitHub/TestAngular/desafioPraticoAngular/libs/todos/data-access/src/lib/todos.effects.ts">
+      <metrics statements="7" coveredstatements="7" conditionals="2" coveredconditionals="1" methods="6" coveredmethods="6"/>
+      <line num="7" count="1" type="stmt"/>
+      <line num="8" count="3" type="stmt"/>
+      <line num="9" count="3" type="stmt"/>
+      <line num="10" count="3" type="stmt"/>
+      <line num="11" count="1" type="stmt"/>
+      <line num="12" count="1" type="stmt"/>
+      <line num="17" count="1" type="stmt"/>
+    </file>
+    <file name="todos.reducer.ts" path="/Users/duka/ProjetosGitHub/TestAngular/desafioPraticoAngular/libs/todos/data-access/src/lib/todos.reducer.ts">
+      <metrics statements="8" coveredstatements="8" conditionals="2" coveredconditionals="2" methods="5" coveredmethods="5"/>
+      <line num="3" count="2" type="stmt"/>
+      <line num="8" count="2" type="stmt"/>
+      <line num="10" count="2" type="stmt"/>
+      <line num="14" count="2" type="stmt"/>
+      <line num="19" count="1" type="stmt"/>
+      <line num="24" count="4" type="stmt"/>
+      <line num="26" count="6" type="cond" truecount="2" falsecount="0"/>
+      <line num="29" count="2" type="stmt"/>
+    </file>
+    <file name="todos.selectors.ts" path="/Users/duka/ProjetosGitHub/TestAngular/desafioPraticoAngular/libs/todos/data-access/src/lib/todos.selectors.ts">
+      <metrics statements="10" coveredstatements="10" conditionals="2" coveredconditionals="2" methods="11" coveredmethods="11"/>
+      <line num="4" count="1" type="stmt"/>
+      <line num="5" count="10" type="cond" truecount="2" falsecount="0"/>
+      <line num="6" count="6" type="stmt"/>
+      <line num="7" count="2" type="stmt"/>
+      <line num="8" count="2" type="stmt"/>
+      <line num="9" count="4" type="stmt"/>
+      <line num="10" count="3" type="stmt"/>
+      <line num="11" count="2" type="stmt"/>
+      <line num="13" count="3" type="stmt"/>
+      <line num="14" count="3" type="stmt"/>
+    </file>
+  </project>
+</coverage>

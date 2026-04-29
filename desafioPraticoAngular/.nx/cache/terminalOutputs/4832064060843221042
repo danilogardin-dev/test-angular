@@ -1,0 +1,29 @@
+> nx run todos-feature:test
+
+[?25l
+[1m[30m[46m RUN [49m[39m[22m [36mv4.1.5 [39m[90m/Users/duka/ProjetosGitHub/TestAngular/desafioPraticoAngular/libs/todos/feature[39m
+
+[31mNo test files found, exiting with code 1
+[39m
+[2minclude: [22m[33m{src,tests}/**/*.{test,spec}.{js,mjs,cjs,ts,mts,cts,jsx,tsx}[39m
+[2mexclude:  [22m[33m**/node_modules/**[2m, [22m**/.git/**[39m
+
+[?25h[31m(!) Failed to run dependency scan. Skipping dependency pre-bundling. Error: [31m  Failed to scan for dependencies from entries:
+  /Users/duka/ProjetosGitHub/TestAngular/desafioPraticoAngular/libs/todos/feature/src/lib/lista-todos.component.html
+
+  [31mBuild failed with 1 error:
+
+[plugin vite:dep-scan:resolve]
+Error: The server is being restarted or closed. Request is outdated
+    at throwClosedServerError (file:///Users/duka/ProjetosGitHub/TestAngular/desafioPraticoAngular/node_modules/vite/dist/node/chunks/node.js:29921:30)
+    at EnvironmentPluginContainer.resolveId (file:///Users/duka/ProjetosGitHub/TestAngular/desafioPraticoAngular/node_modules/vite/dist/node/chunks/node.js:30053:65)
+    at resolve (file:///Users/duka/ProjetosGitHub/TestAngular/desafioPraticoAngular/node_modules/vite/dist/node/chunks/node.js:30766:16)
+    at PluginContextImpl.resolveId (file:///Users/duka/ProjetosGitHub/TestAngular/desafioPraticoAngular/node_modules/vite/dist/node/chunks/node.js:30887:23)
+    at plugin (file:///Users/duka/ProjetosGitHub/TestAngular/desafioPraticoAngular/node_modules/vite/node_modules/rolldown/dist/shared/bindingify-input-options-DbbBhzky.mjs:1079:16)
+    at plugin.<computed> (file:///Users/duka/ProjetosGitHub/TestAngular/desafioPraticoAngular/node_modules/vite/node_modules/rolldown/dist/shared/bindingify-input-options-DbbBhzky.mjs:1612:12)
+    at aggregateBindingErrorsIntoJsError (file:///Users/duka/ProjetosGitHub/TestAngular/desafioPraticoAngular/node_modules/vite/node_modules/rolldown/dist/shared/error-DL-e8-oE.mjs:48:18)
+    at unwrapBindingResult (file:///Users/duka/ProjetosGitHub/TestAngular/desafioPraticoAngular/node_modules/vite/node_modules/rolldown/dist/shared/error-DL-e8-oE.mjs:18:128)
+    at scan (file:///Users/duka/ProjetosGitHub/TestAngular/desafioPraticoAngular/node_modules/vite/node_modules/rolldown/dist/experimental-index.mjs:176:3)
+    at Object.build (file:///Users/duka/ProjetosGitHub/TestAngular/desafioPraticoAngular/node_modules/vite/dist/node/chunks/node.js:30714:3)
+    at scan (file:///Users/duka/ProjetosGitHub/TestAngular/desafioPraticoAngular/node_modules/vite/dist/node/chunks/node.js:30659:4)
+    at file:///Users/duka/ProjetosGitHub/TestAngular/desafioPraticoAngular/node_modules/vite/dist/node/chunks/node.js:23222:15[39m

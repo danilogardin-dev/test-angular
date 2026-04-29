@@ -1,0 +1,109 @@
+{
+  "run": {
+    "command": "nx run-many --target=test --all --watch=false --coverage --skip-nx-cache --output-style=stream",
+    "startTime": "2026-04-29T01:37:52.144Z",
+    "endTime": "2026-04-29T01:38:06.930Z",
+    "inner": false
+  },
+  "tasks": [
+    {
+      "taskId": "shared-util-validators:test",
+      "target": "test",
+      "projectName": "shared-util-validators",
+      "hash": "13403383948732375030",
+      "startTime": "2026-04-29T01:37:52.173Z",
+      "endTime": "2026-04-29T01:37:56.849Z",
+      "params": "",
+      "cacheStatus": "cache-miss",
+      "status": 0
+    },
+    {
+      "taskId": "users-data-access:test",
+      "target": "test",
+      "projectName": "users-data-access",
+      "hash": "14274877610672746311",
+      "startTime": "2026-04-29T01:37:52.173Z",
+      "endTime": "2026-04-29T01:37:56.871Z",
+      "params": "",
+      "cacheStatus": "cache-miss",
+      "status": 0
+    },
+    {
+      "taskId": "shared-util-masks:test",
+      "target": "test",
+      "projectName": "shared-util-masks",
+      "hash": "15230004916584682816",
+      "startTime": "2026-04-29T01:37:52.173Z",
+      "endTime": "2026-04-29T01:37:56.941Z",
+      "params": "",
+      "cacheStatus": "cache-miss",
+      "status": 0
+    },
+    {
+      "taskId": "todos-data-access:test",
+      "target": "test",
+      "projectName": "todos-data-access",
+      "hash": "18326131241361537967",
+      "startTime": "2026-04-29T01:37:56.944Z",
+      "endTime": "2026-04-29T01:38:01.571Z",
+      "params": "",
+      "cacheStatus": "cache-miss",
+      "status": 0
+    },
+    {
+      "taskId": "users-ui:test",
+      "target": "test",
+      "projectName": "users-ui",
+      "hash": "5148499085227733196",
+      "startTime": "2026-04-29T01:37:56.876Z",
+      "endTime": "2026-04-29T01:38:01.738Z",
+      "params": "",
+      "cacheStatus": "cache-miss",
+      "status": 0
+    },
+    {
+      "taskId": "users-feature-modal:test",
+      "target": "test",
+      "projectName": "users-feature-modal",
+      "hash": "5103289331128601123",
+      "startTime": "2026-04-29T01:37:56.856Z",
+      "endTime": "2026-04-29T01:38:02.900Z",
+      "params": "",
+      "cacheStatus": "cache-miss",
+      "status": 0
+    },
+    {
+      "taskId": "todos-feature:test",
+      "target": "test",
+      "projectName": "todos-feature",
+      "hash": "4811884064231904413",
+      "startTime": "2026-04-29T01:38:01.741Z",
+      "endTime": "2026-04-29T01:38:06.367Z",
+      "params": "",
+      "cacheStatus": "cache-miss",
+      "status": 0
+    },
+    {
+      "taskId": "users-feature-list:test",
+      "target": "test",
+      "projectName": "users-feature-list",
+      "hash": "12818654700102139428",
+      "startTime": "2026-04-29T01:38:01.573Z",
+      "endTime": "2026-04-29T01:38:06.901Z",
+      "params": "",
+      "cacheStatus": "cache-miss",
+      "status": 0
+    },
+    {
+      "taskId": "shell:test",
+      "target": "test",
+      "projectName": "shell",
+      "hash": "17185149604875308116",
+      "startTime": "2026-04-29T01:38:02.902Z",
+      "endTime": "2026-04-29T01:38:06.929Z",
+      "params": "",
+      "cacheStatus": "cache-miss",
+      "status": 0
+    }
+  ]
+}

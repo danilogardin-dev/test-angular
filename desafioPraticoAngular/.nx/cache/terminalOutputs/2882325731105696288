@@ -1,0 +1,25 @@
+
+ RUN  v4.1.5 /Users/duka/ProjetosGitHub/TestAngular/desafioPraticoAngular/libs/users/feature-modal
+      Coverage enabled with v8
+
+ [32m✓[39m |users-feature-modal| src/lib/modal-usuario.component.spec.ts (15 tests) 880ms
+
+ Test Files  1 passed (1)
+      Tests  15 passed (15)
+   Start at  22:00:04
+   Duration  2.42s (transform 735ms, setup 729ms, import 381ms, tests 880ms, environment 266ms)
+
+ % Coverage report from v8
+-------------------|---------|----------|---------|---------|-------------------
+File               | % Stmts | % Branch | % Funcs | % Lines | Uncovered Line #s 
+-------------------|---------|----------|---------|---------|-------------------
+[32;1mAll files         [0m | [32;1m  94.59[0m | [32;1m    91.3[0m | [32;1m    100[0m | [32;1m  94.44[0m | [31;1m                 [0m 
+[32;1m ...o.component.ts[0m | [32;1m  94.59[0m | [32;1m    91.3[0m | [32;1m    100[0m | [32;1m  94.44[0m | [31;1m76,81            [0m 
+-------------------|---------|----------|---------|---------|-------------------
+
+=============================== Coverage summary ===============================
+[32;1mStatements   : 94.59% ( 35/37 )[0m
+[32;1mBranches     : 91.3% ( 21/23 )[0m
+[32;1mFunctions    : 100% ( 5/5 )[0m
+[32;1mLines        : 94.44% ( 34/36 )[0m
+================================================================================

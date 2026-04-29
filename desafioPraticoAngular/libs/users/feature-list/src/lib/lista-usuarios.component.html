@@ -1,0 +1,62 @@
+<section class="lista-usuarios">
+  <header class="lista-usuarios__busca">
+    <mat-form-field appearance="outline" class="lista-usuarios__campo-busca">
+      <mat-icon matPrefix>search</mat-icon>
+      <input
+        matInput
+        type="text"
+        placeholder="Pesquisar usuário por nome..."
+        [formControl]="buscaControl"
+      />
+    </mat-form-field>
+  </header>
+
+  <div class="lista-usuarios__titulo">
+    <h2>Usuários cadastrados</h2>
+    <button mat-icon-button (click)="recarregar()" aria-label="Recarregar">
+      <mat-icon>refresh</mat-icon>
+    </button>
+  </div>
+
+  @if (loading()) {
+    <div class="lista-usuarios__loading">
+      <mat-spinner diameter="40"></mat-spinner>
+      <p>Carregando usuários...</p>
+    </div>
+  } @else if (erro(); as msgErro) {
+    <div class="lista-usuarios__erro">
+      <mat-icon>error_outline</mat-icon>
+      <span>{{ msgErro }}</span>
+    </div>
+  } @else if (usuarios().length === 0) {
+    <p class="lista-usuarios__vazio">Nenhum usuário encontrado.</p>
+  } @else {
+    <div class="lista-usuarios__cards">
+      @for (usuario of usuarios(); track usuario.id) {
+        <lib-card-usuario
+          [usuario]="usuario"
+          (editar)="onEditarUsuario($event)"
+        />
+      }
+    </div>
+
+    <mat-paginator
+      [length]="total()"
+      [pageSize]="tamanhoPagina()"
+      [pageIndex]="paginaAtual() - 1"
+      [hidePageSize]="true"
+      (page)="onMudarPagina($event)"
+      aria-label="Selecionar página de usuários"
+    />
+  }
+
+  <button
+    mat-fab
+    class="lista-usuarios__fab"
+    color="warn"
+    (click)="abrirCadastro()"
+    aria-label="Adicionar usuário"
+  >
+    <mat-icon>add</mat-icon>
+  </button>
+</section>

@@ -1,0 +1,84 @@
+> nx run users-feature-modal:test
+
+[?25l
+[1m[30m[46m RUN [49m[39m[22m [36mv4.1.5 [39m[90m/Users/duka/ProjetosGitHub/TestAngular/desafioPraticoAngular/libs/users/feature-modal[39m
+      [2mCoverage enabled with [22m[33mv8[39m
+
+[?2026h
+[1m[33m ❯ [39m[22m[30m[43m users-feature-modal [49m[39m src/lib/modal-usuario.component.spec.ts[2m [queued][22m
+
+[2m Test Files [22m[1m[32m0 passed[39m[22m[90m (1)[39m
+[2m      Tests [22m[1m[32m0 passed[39m[22m[90m (0)[39m
+[2m   Start at [22m21:50:21
+[2m   Duration [22m302ms
+[?2026l[?2026h[K[1A[K[1A[K[1A[K[1A[K[1A[K[1A[K[1A[K
+[1m[33m ❯ [39m[22m[30m[43m users-feature-modal [49m[39m src/lib/modal-usuario.component.spec.ts[2m [queued][22m
+
+[2m Test Files [22m[1m[32m0 passed[39m[22m[90m (1)[39m
+[2m      Tests [22m[1m[32m0 passed[39m[22m[90m (0)[39m
+[2m   Start at [22m21:50:21
+[2m   Duration [22m908ms
+[?2026l[?2026h[K[1A[K[1A[K[1A[K[1A[K[1A[K[1A[K[1A[K
+[1m[33m ❯ [39m[22m[30m[43m users-feature-modal [49m[39m src/lib/modal-usuario.component.spec.ts[2m 1/15[22m
+
+[2m Test Files [22m[1m[32m0 passed[39m[22m[90m (1)[39m
+[2m      Tests [22m[1m[32m1 passed[39m[22m[90m (15)[39m
+[2m   Start at [22m21:50:21
+[2m   Duration [22m1.31s
+[?2026l[?2026h[K[1A[K[1A[K[1A[K[1A[K[1A[K[1A[K[1A[K
+[1m[33m ❯ [39m[22m[30m[43m users-feature-modal [49m[39m src/lib/modal-usuario.component.spec.ts[2m 3/15[22m
+
+[2m Test Files [22m[1m[32m0 passed[39m[22m[90m (1)[39m
+[2m      Tests [22m[1m[32m3 passed[39m[22m[90m (15)[39m
+[2m   Start at [22m21:50:21
+[2m   Duration [22m1.41s
+[?2026l[?2026h[K[1A[K[1A[K[1A[K[1A[K[1A[K[1A[K[1A[K
+[1m[33m ❯ [39m[22m[30m[43m users-feature-modal [49m[39m src/lib/modal-usuario.component.spec.ts[2m 6/15[22m
+
+[2m Test Files [22m[1m[32m0 passed[39m[22m[90m (1)[39m
+[2m      Tests [22m[1m[32m6 passed[39m[22m[90m (15)[39m
+[2m   Start at [22m21:50:21
+[2m   Duration [22m1.51s
+[?2026l[?2026h[K[1A[K[1A[K[1A[K[1A[K[1A[K[1A[K[1A[K
+[1m[33m ❯ [39m[22m[30m[43m users-feature-modal [49m[39m src/lib/modal-usuario.component.spec.ts[2m 9/15[22m
+
+[2m Test Files [22m[1m[32m0 passed[39m[22m[90m (1)[39m
+[2m      Tests [22m[1m[32m9 passed[39m[22m[90m (15)[39m
+[2m   Start at [22m21:50:21
+[2m   Duration [22m1.71s
+[?2026l[K[1A[K[1A[K[1A[K[1A[K[1A[K[1A[K[1A[K [32m✓[39m [30m[43m users-feature-modal [49m[39m src/lib/modal-usuario.component.spec.ts [2m([22m[2m15 tests[22m[2m)[22m[33m 758[2mms[22m[39m
+   [32m✓[39m ModalUsuarioComponent [2m(15)[22m
+     [32m✓[39m modo cadastro (sem dados) [2m(6)[22m
+       [32m✓[39m inicia em modo cadastro[32m 203[2mms[22m[39m
+       [32m✓[39m form começa inválido[32m 62[2mms[22m[39m
+       [32m✓[39m form fica válido com dados corretos[32m 63[2mms[22m[39m
+       [32m✓[39m salvar() chama store.criar e fecha dialog[32m 48[2mms[22m[39m
+       [32m✓[39m salvar() com form inválido NÃO chama store nem fecha dialog[32m 41[2mms[22m[39m
+       [32m✓[39m cancelar() fecha dialog sem salvar[32m 39[2mms[22m[39m
+     [32m✓[39m modo edição (com dados) [2m(4)[22m
+       [32m✓[39m inicia em modo edição[32m 45[2mms[22m[39m
+       [32m✓[39m preenche o form com os dados do usuário (CPF e telefone formatados)[32m 39[2mms[22m[39m
+       [32m✓[39m form começa válido com dados existentes[32m 38[2mms[22m[39m
+       [32m✓[39m salvar() chama store.atualizar com id e novos dados[32m 36[2mms[22m[39m
+     [32m✓[39m mensagens de erro [2m(5)[22m
+       [32m✓[39m mostra "Campo obrigatório" para campo vazio touched[32m 29[2mms[22m[39m
+       [32m✓[39m mostra "Email inválido" para email mal formatado[32m 29[2mms[22m[39m
+       [32m✓[39m mostra "CPF inválido" para CPF com dígitos errados[32m 28[2mms[22m[39m
+       [32m✓[39m mostra "Telefone inválido" para telefone curto[32m 28[2mms[22m[39m
+       [32m✓[39m retorna null se campo não foi touched[32m 29[2mms[22m[39m
+
+[2m Test Files [22m [1m[32m1 passed[39m[22m[90m (1)[39m
+[2m      Tests [22m [1m[32m15 passed[39m[22m[90m (15)[39m
+[2m   Start at [22m 21:50:21
+[2m   Duration [22m 1.84s[2m (transform 420ms, setup 420ms, import 300ms, tests 758ms, environment 230ms)[22m
+
+[34m % [39m[2mCoverage report from [22m[33mv8[39m
+------------------------------|---------|----------|---------|---------|-------------------
+File                          | % Stmts | % Branch | % Funcs | % Lines | Uncovered Line #s 
+------------------------------|---------|----------|---------|---------|-------------------
+[32;1mAll files                    [0m | [32;1m  94.44[0m | [32;1m    91.3[0m | [32;1m    100[0m | [32;1m  94.28[0m | [31;1m                 [0m 
+ modal-usuario.component.html |       0 |        0 |       0 |       0 | [31;1m                 [0m 
+ modal-usuario.component.scss |       0 |        0 |       0 |       0 | [31;1m                 [0m 
+[32;1m modal-usuario.component.ts  [0m | [32;1m  94.44[0m | [32;1m    91.3[0m | [32;1m    100[0m | [32;1m  94.28[0m | [31;1m71,76            [0m 
+------------------------------|---------|----------|---------|---------|-------------------
+[?25h

@@ -1,0 +1,52 @@
+.app-toolbar {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background-color: #424242;
+  color: white;
+
+  .app-title {
+    font-weight: 500;
+    font-size: 1.1rem;
+  }
+
+  .spacer {
+    flex: 1 1 auto;
+  }
+
+  a.mat-mdc-button {
+    color: white;
+    margin-left: 0.5rem;
+
+    &.active-link {
+      background-color: rgba(255, 255, 255, 0.15);
+    }
+  }
+
+  // Telas pequenas — esconde texto dos links, mantém só ícone
+  @media (max-width: 600px) {
+    .app-title {
+      font-size: 0.95rem;
+    }
+
+    a.mat-mdc-button {
+      min-width: 0;
+      padding: 0 0.5rem;
+
+      // Mantém só o ícone visível
+      .mat-icon + * {
+        display: none;
+      }
+    }
+  }
+}
+
+.app-content {
+  padding: 1.5rem;
+  max-width: 1200px;
+  margin: 0 auto;
+
+  @media (max-width: 600px) {
+    padding: 1rem 0.75rem;
+  }
+}

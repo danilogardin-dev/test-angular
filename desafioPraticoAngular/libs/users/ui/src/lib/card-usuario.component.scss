@@ -1,0 +1,63 @@
+.card-usuario {
+  margin-bottom: 0.75rem;
+
+  &__content {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 0.5rem 0.5rem 0.5rem 1rem;
+  }
+
+  &__avatar {
+    color: rgba(0, 0, 0, 0.4);
+    font-size: 32px;
+    width: 32px;
+    height: 32px;
+    flex-shrink: 0;
+  }
+
+  &__info {
+    flex: 0 0 30%;
+    min-width: 200px;
+  }
+
+  &__nome {
+    font-weight: 500;
+    color: rgba(0, 0, 0, 0.87);
+  }
+
+  &__email {
+    flex: 1;
+    color: rgba(0, 0, 0, 0.6);
+    font-size: 0.9rem;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  &__editar {
+    color: rgba(0, 0, 0, 0.6);
+    flex-shrink: 0;
+  }
+
+  // Mobile — empilha conteúdo
+  @media (max-width: 600px) {
+    &__content {
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      padding: 0.75rem;
+    }
+
+    &__info {
+      flex: 1;
+      min-width: 0;
+    }
+
+    &__email {
+      flex: 0 0 100%;
+      font-size: 0.85rem;
+      order: 3;
+      padding-left: 3rem; // alinha embaixo do nome
+    }
+  }
+}

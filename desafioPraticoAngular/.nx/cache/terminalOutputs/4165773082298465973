@@ -1,0 +1,35 @@
+> nx run shared-util-masks:test
+
+[?25l
+[1m[30m[46m RUN [49m[39m[22m [36mv4.1.5 [39m[90m/Users/duka/ProjetosGitHub/TestAngular/desafioPraticoAngular/libs/shared/util-masks[39m
+
+[?2026h
+[2m Test Files [22m[1m[32m0 passed[39m[22m[90m (2)[39m
+[2m      Tests [22m[1m[32m0 passed[39m[22m[90m (0)[39m
+[2m   Start at [22m22:09:01
+[2m   Duration [22m934ms
+[?2026l[?2026h[K[1A[K[1A[K[1A[K[1A[K[1A[K
+[1m[33m ❯ [39m[22m[30m[42m shared-util-masks [49m[39m src/lib/cpf-mask.directive.spec.ts[2m [queued][22m
+[1m[33m ❯ [39m[22m[30m[42m shared-util-masks [49m[39m src/lib/telefone-mask.directive.spec.ts[2m [queued][22m
+
+[2m Test Files [22m[1m[32m0 passed[39m[22m[90m (2)[39m
+[2m      Tests [22m[1m[32m0 passed[39m[22m[90m (0)[39m
+[2m   Start at [22m22:09:01
+[2m   Duration [22m1.96s
+[?2026l[?2026h[K[1A[K[1A[K[1A[K[1A[K[1A[K[1A[K[1A[K[1A[K
+[1m[33m ❯ [39m[22m[30m[42m shared-util-masks [49m[39m src/lib/cpf-mask.directive.spec.ts[2m [queued][22m
+[1m[33m ❯ [39m[22m[30m[42m shared-util-masks [49m[39m src/lib/telefone-mask.directive.spec.ts[2m 0/7[22m
+
+[2m Test Files [22m[1m[32m0 passed[39m[22m[90m (2)[39m
+[2m      Tests [22m[1m[32m0 passed[39m[22m[90m (7)[39m
+[2m   Start at [22m22:09:01
+[2m   Duration [22m2.28s
+[?2026l[K[1A[K[1A[K[1A[K[1A[K[1A[K[1A[K[1A[K[1A[K [32m✓[39m [30m[42m shared-util-masks [49m[39m src/lib/cpf-mask.directive.spec.ts [2m([22m[2m5 tests[22m[2m)[22m[32m 66[2mms[22m[39m
+ [32m✓[39m [30m[42m shared-util-masks [49m[39m src/lib/telefone-mask.directive.spec.ts [2m([22m[2m7 tests[22m[2m)[22m[32m 91[2mms[22m[39m
+
+[2m Test Files [22m [1m[32m2 passed[39m[22m[90m (2)[39m
+[2m      Tests [22m [1m[32m12 passed[39m[22m[90m (12)[39m
+[2m   Start at [22m 22:09:01
+[2m   Duration [22m 2.40s[2m (transform 1.73s, setup 2.28s, import 300ms, tests 157ms, environment 1.37s)[22m
+
+[?25h

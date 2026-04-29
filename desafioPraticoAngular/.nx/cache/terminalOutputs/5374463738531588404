@@ -1,0 +1,53 @@
+> nx run users-feature-list:test
+
+[?25l
+[1m[30m[46m RUN [49m[39m[22m [36mv4.1.5 [39m[90m/Users/duka/ProjetosGitHub/TestAngular/desafioPraticoAngular/libs/users/feature-list[39m
+
+[?2026h
+[1m[33m ❯ [39m[22m[30m[46m users-feature-list [49m[39m src/lib/lista-usuarios.component.spec.ts[2m [queued][22m
+
+[2m Test Files [22m[1m[32m0 passed[39m[22m[90m (1)[39m
+[2m      Tests [22m[1m[32m0 passed[39m[22m[90m (0)[39m
+[2m   Start at [22m21:25:58
+[2m   Duration [22m503ms
+[?2026l[?2026h[K[1A[K[1A[K[1A[K[1A[K[1A[K[1A[K[1A[K
+[1m[33m ❯ [39m[22m[30m[46m users-feature-list [49m[39m src/lib/lista-usuarios.component.spec.ts[2m [queued][22m
+
+[2m Test Files [22m[1m[32m0 passed[39m[22m[90m (1)[39m
+[2m      Tests [22m[1m[32m0 passed[39m[22m[90m (0)[39m
+[2m   Start at [22m21:25:58
+[2m   Duration [22m911ms
+[?2026l[?2026h[K[1A[K[1A[K[1A[K[1A[K[1A[K[1A[K[1A[K
+[1m[33m ❯ [39m[22m[30m[46m users-feature-list [49m[39m src/lib/lista-usuarios.component.spec.ts[2m 0/4[22m
+
+[2m Test Files [22m[1m[32m0 passed[39m[22m[90m (1)[39m
+[2m      Tests [22m[1m[32m0 passed[39m[22m[90m (4)[39m
+[2m   Start at [22m21:25:58
+[2m   Duration [22m1.24s
+[?2026l[?2026h[K[1A[K[1A[K[1A[K[1A[K[1A[K[1A[K[1A[K
+[1m[33m ❯ [39m[22m[30m[46m users-feature-list [49m[39m src/lib/lista-usuarios.component.spec.ts[2m 1/4[22m
+
+[2m Test Files [22m[1m[32m0 passed[39m[22m[90m (1)[39m
+[2m      Tests [22m[1m[32m1 passed[39m[22m[90m (4)[39m
+[2m   Start at [22m21:25:58
+[2m   Duration [22m1.54s
+[?2026l[?2026h[K[1A[K[1A[K[1A[K[1A[K[1A[K[1A[K[1A[K
+[1m[33m ❯ [39m[22m[30m[46m users-feature-list [49m[39m src/lib/lista-usuarios.component.spec.ts[2m 3/4[22m
+
+[2m Test Files [22m[1m[32m0 passed[39m[22m[90m (1)[39m
+[2m      Tests [22m[1m[32m3 passed[39m[22m[90m (4)[39m
+[2m   Start at [22m21:25:58
+[2m   Duration [22m1.84s
+[?2026l[K[1A[K[1A[K[1A[K[1A[K[1A[K[1A[K[1A[K [32m✓[39m [30m[46m users-feature-list [49m[39m src/lib/lista-usuarios.component.spec.ts [2m([22m[2m4 tests[22m[2m)[22m[33m 611[2mms[22m[39m
+   [32m✓[39m ListaUsuariosComponent [2m(4)[22m
+     [32m✓[39m cria o componente[32m 141[2mms[22m[39m
+     [32m✓[39m chama store.carregar() no ngOnInit[32m 37[2mms[22m[39m
+     [33m[2m✓[22m[39m chama store.filtrar com debounce ao digitar [33m 381[2mms[22m[39m
+     [32m✓[39m chama store.mudarPagina quando paginação muda[32m 51[2mms[22m[39m
+
+[2m Test Files [22m [1m[32m1 passed[39m[22m[90m (1)[39m
+[2m      Tests [22m [1m[32m4 passed[39m[22m[90m (4)[39m
+[2m   Start at [22m 21:25:58
+[2m   Duration [22m 1.94s[2m (transform 485ms, setup 475ms, import 342ms, tests 611ms, environment 422ms)[22m
+
+[?25h

@@ -1,0 +1,77 @@
+> nx run shell:test
+
+[?25l[2m◼[22m Building...
+[2K[1A[2K[G[33m⠋[39m Building...
+[2K[1A[2K[G[33m⠙[39m Building...
+[2K[1A[2K[G[33m⠹[39m Building...
+[2K[1A[2K[G[33m⠸[39m Building...
+[2K[1A[2K[G[33m⠼[39m Building...
+[2K[1A[2K[G[33m⠴[39m Building...
+[2K[1A[2K[G[33m⠦[39m Building...
+[2K[1A[2K[G[33m⠧[39m Building...
+[2K[1A[2K[G[33m⠇[39m Building...
+[2K[1A[2K[G[33m⠏[39m Building...
+[2K[1A[2K[G[33m⠋[39m Building...
+[2K[1A[2K[G[33m⠙[39m Building...
+[2K[1A[2K[G[33m⠹[39m Building...
+[2K[1A[2K[G[33m⠸[39m Building...
+[2K[1A[2K[G[33m⠼[39m Building...
+[2K[1A[2K[G[33m⠴[39m Building...
+[2K[1A[2K[G[33m⠦[39m Building...
+[2K[1A[2K[G[33m⠧[39m Building...
+[2K[1A[2K[G[32m✔[39m Building...
+[2K[1A[2K[G[?25h[37m[1mInitial chunk files[22m [2m | [22m[1mNames[22m            [2m | [22m [1mRaw size[22m
+[32mstyles.css[37m          [2m | [22m[2mstyles[22m           [2m | [22m  [36m9.10 kB[37m[2m | [22m
+[32mspec-app-app.js[37m     [2m | [22m[2mspec-app-app[22m     [2m | [22m  [36m5.93 kB[37m[2m | [22m
+[32mchunk-CGZBV6BD.js[37m   [2m | [22m[2m-[22m                [2m | [22m  [36m4.07 kB[37m[2m | [22m
+[32minit-testbed.js[37m     [2m | [22m[2minit-testbed[22m     [2m | [22m  [36m1.21 kB[37m[2m | [22m
+[32mvitest-mock-patch.js[37m[2m | [22m[2mvitest-mock-patch[22m[2m | [22m[36m969 bytes[37m[2m | [22m
+
+[1m [22m                   [2m | [22m[1mInitial total[22m    [2m | [22m [1m21.28 kB[22m
+
+Application bundle generation complete. [1.810 seconds] - 2026-04-29T00:56:03.922Z
+[39m
+[?25l
+[1m[30m[46m RUN [49m[39m[22m [36mv4.1.5 [39m[90m/Users/duka/ProjetosGitHub/TestAngular/desafioPraticoAngular[39m
+      [2mCoverage enabled with [22m[33mv8[39m
+
+[?2026h
+[1m[33m ❯ [39m[22m[30m[42m shell [49m[39m apps/shell/src/app/app.spec.ts[2m [queued][22m
+
+[2m Test Files [22m[1m[32m0 passed[39m[22m[90m (1)[39m
+[2m      Tests [22m[1m[32m0 passed[39m[22m[90m (0)[39m
+[2m   Start at [22m21:56:04
+[2m   Duration [22m303ms
+[?2026l[?2026h[K[1A[K[1A[K[1A[K[1A[K[1A[K[1A[K[1A[K
+[1m[33m ❯ [39m[22m[30m[42m shell [49m[39m apps/shell/src/app/app.spec.ts[2m 0/2[22m
+
+[2m Test Files [22m[1m[32m0 passed[39m[22m[90m (1)[39m
+[2m      Tests [22m[1m[32m0 passed[39m[22m[90m (2)[39m
+[2m   Start at [22m21:56:04
+[2m   Duration [22m506ms
+[?2026l[?2026h[K[1A[K[1A[K[1A[K[1A[K[1A[K[1A[K[1A[K
+[1m[33m ❯ [39m[22m[30m[42m shell [49m[39m apps/shell/src/app/app.spec.ts[2m 1/2[22m
+
+[2m Test Files [22m[1m[32m0 passed[39m[22m[90m (1)[39m
+[2m      Tests [22m[1m[32m1 passed[39m[22m[90m (2)[39m
+[2m   Start at [22m21:56:04
+[2m   Duration [22m606ms
+[?2026l[K[1A[K[1A[K[1A[K[1A[K[1A[K[1A[K[1A[K [32m✓[39m [30m[42m shell [49m[39m apps/shell/src/app/app.spec.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 92[2mms[22m[39m
+   [32m✓[39m App [2m(2)[22m
+     [32m✓[39m should create the app[32m 75[2mms[22m[39m
+     [32m✓[39m should have title "Desafio Attus"[32m 15[2mms[22m[39m
+
+[2m Test Files [22m [1m[32m1 passed[39m[22m[90m (1)[39m
+[2m      Tests [22m [1m[32m2 passed[39m[22m[90m (2)[39m
+[2m   Start at [22m 21:56:04
+[2m   Duration [22m 694ms[2m (transform 27ms, setup 141ms, import 83ms, tests 92ms, environment 241ms)[22m
+
+[34m % [39m[2mCoverage report from [22m[33mv8[39m
+----------|---------|----------|---------|---------|-------------------
+File      | % Stmts | % Branch | % Funcs | % Lines | Uncovered Line #s 
+----------|---------|----------|---------|---------|-------------------
+[32;1mAll files[0m | [32;1m    100[0m | [32;1m      90[0m | [32;1m    100[0m | [32;1m    100[0m | [33;1m                 [0m 
+[32;1m app.html[0m | [32;1m    100[0m | [32;1m     100[0m | [32;1m    100[0m | [32;1m    100[0m | [33;1m                 [0m 
+[32;1m app.ts  [0m | [32;1m    100[0m | [32;1m      90[0m | [32;1m    100[0m | [32;1m    100[0m | [33;1m14               [0m 
+----------|---------|----------|---------|---------|-------------------
+[?25h[?25h

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<coverage generated="1777426686913" clover="3.2.0">
+  <project timestamp="1777426686913" name="All files">
+    <metrics statements="16" coveredstatements="16" conditionals="10" coveredconditionals="9" methods="1" coveredmethods="1" elements="27" coveredelements="26" complexity="0" loc="16" ncloc="16" packages="1" files="2" classes="2"/>
+    <file name="app.html" path="/Users/duka/ProjetosGitHub/TestAngular/desafioPraticoAngular/apps/shell/src/app/app.html">
+      <metrics statements="14" coveredstatements="14" conditionals="0" coveredconditionals="0" methods="0" coveredmethods="0"/>
+      <line num="1" count="2" type="stmt"/>
+      <line num="2" count="2" type="stmt"/>
+      <line num="3" count="2" type="stmt"/>
+      <line num="4" count="2" type="stmt"/>
+      <line num="5" count="2" type="stmt"/>
+      <line num="6" count="2" type="stmt"/>
+      <line num="7" count="2" type="stmt"/>
+      <line num="8" count="2" type="stmt"/>
+      <line num="9" count="2" type="stmt"/>
+      <line num="10" count="2" type="stmt"/>
+      <line num="11" count="2" type="stmt"/>
+      <line num="14" count="2" type="stmt"/>
+      <line num="15" count="2" type="stmt"/>
+      <line num="16" count="2" type="stmt"/>
+    </file>
+    <file name="app.ts" path="/Users/duka/ProjetosGitHub/TestAngular/desafioPraticoAngular/apps/shell/src/app/app.ts">
+      <metrics statements="2" coveredstatements="2" conditionals="10" coveredconditionals="9" methods="1" coveredmethods="1"/>
+      <line num="14" count="2" type="cond" truecount="9" falsecount="1"/>
+      <line num="15" count="2" type="stmt"/>
+    </file>
+  </project>
+</coverage>

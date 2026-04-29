@@ -1,0 +1,74 @@
+> nx run users-data-access:test
+
+[?25l
+[1m[30m[46m RUN [49m[39m[22m [36mv4.1.5 [39m[90m/Users/duka/ProjetosGitHub/TestAngular/desafioPraticoAngular/libs/users/data-access[39m
+
+[?2026h
+[1m[33m ❯ [39m[22m[30m[43m users-data-access [49m[39m src/lib/usuarios.store.spec.ts[2m [queued][22m
+
+[2m Test Files [22m[1m[32m0 passed[39m[22m[90m (2)[39m
+[2m      Tests [22m[1m[32m0 passed[39m[22m[90m (0)[39m
+[2m   Start at [22m22:26:34
+[2m   Duration [22m608ms
+[?2026l[?2026h[K[1A[K[1A[K[1A[K[1A[K[1A[K[1A[K[1A[K
+[1m[33m ❯ [39m[22m[30m[43m users-data-access [49m[39m src/lib/usuarios.service.spec.ts[2m [queued][22m
+[1m[33m ❯ [39m[22m[30m[43m users-data-access [49m[39m src/lib/usuarios.store.spec.ts[2m [queued][22m
+
+[2m Test Files [22m[1m[32m0 passed[39m[22m[90m (2)[39m
+[2m      Tests [22m[1m[32m0 passed[39m[22m[90m (0)[39m
+[2m   Start at [22m22:26:34
+[2m   Duration [22m917ms
+[?2026l[?2026h[K[1A[K[1A[K[1A[K[1A[K[1A[K[1A[K[1A[K[1A[K
+[1m[33m ❯ [39m[22m[30m[43m users-data-access [49m[39m src/lib/usuarios.service.spec.ts[2m 0/5[22m
+[1m[33m ❯ [39m[22m[30m[43m users-data-access [49m[39m src/lib/usuarios.store.spec.ts[2m [queued][22m
+
+[2m Test Files [22m[1m[32m0 passed[39m[22m[90m (2)[39m
+[2m      Tests [22m[1m[32m0 passed[39m[22m[90m (5)[39m
+[2m   Start at [22m22:26:34
+[2m   Duration [22m1.43s
+[?2026l[K[1A[K[1A[K[1A[K[1A[K[1A[K[1A[K[1A[K[1A[K [32m✓[39m [30m[43m users-data-access [49m[39m src/lib/usuarios.service.spec.ts [2m([22m[2m5 tests[22m[2m)[22m[32m 30[2mms[22m[39m
+ [31m❯[39m [30m[43m users-data-access [49m[39m src/lib/usuarios.store.spec.ts [2m([22m[2m15 tests[22m[2m | [22m[31m1 failed[39m[2m)[22m[32m 52[2mms[22m[39m
+       [32m✓[39m inicia com lista vazia[32m 15[2mms[22m[39m
+       [32m✓[39m preenche usuarios após sucesso[32m 6[2mms[22m[39m
+       [32m✓[39m seta erro quando service falha[32m 3[2mms[22m[39m
+       [32m✓[39m filtra por nome (case-insensitive)[32m 3[2mms[22m[39m
+       [32m✓[39m filtro vazio retorna todos[32m 1[2mms[22m[39m
+       [32m✓[39m reseta página para 1 ao filtrar[32m 1[2mms[22m[39m
+       [32m✓[39m calcula totalPaginas corretamente[32m 1[2mms[22m[39m
+[31m       [31m×[31m usuariosPaginados retorna apenas os da página atual[39m[32m 6[2mms[22m[39m
+       [32m✓[39m mudarPagina respeita limites[32m 3[2mms[22m[39m
+       [32m✓[39m adiciona novo usuário à lista[32m 2[2mms[22m[39m
+       [32m✓[39m substitui o usuário com id correspondente[32m 1[2mms[22m[39m
+       [32m✓[39m remove o usuário com id correspondente[32m 1[2mms[22m[39m
+       [32m✓[39m seta erro quando criar() falha[32m 1[2mms[22m[39m
+       [32m✓[39m seta erro quando atualizar() falha[32m 2[2mms[22m[39m
+       [32m✓[39m seta erro quando excluir() falha[32m 3[2mms[22m[39m
+
+[31m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[39m[1m[41m Failed Tests 1 [49m[22m[31m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[39m
+
+[41m[1m FAIL [22m[49m [30m[43m users-data-access [49m[39m src/lib/usuarios.store.spec.ts[2m > [22mUsuariosStore[2m > [22mpaginação[2m > [22musuariosPaginados retorna apenas os da página atual
+[31m[1mAssertionError[22m: expected [ …(3) ] to have a length of 5 but got 3[39m
+
+[32m- Expected[39m
+[31m+ Received[39m
+
+[32m- 5[39m
+[31m+ 3[39m
+
+[36m [2m❯[22m src/lib/usuarios.store.spec.ts:[2m84:47[22m[39m
+    [90m 82|[39m     [34mit[39m([32m'filtro vazio retorna todos'[39m[33m,[39m () [33m=>[39m {
+    [90m 83|[39m       store[33m.[39m[34mfiltrar[39m([32m''[39m)[33m;[39m
+    [90m 84|[39m       [34mexpect[39m(store[33m.[39m[34musuariosFiltrados[39m())[33m.[39m[34mtoHaveLength[39m([34m6[39m)[33m;[39m
+    [90m   |[39m                                               [31m^[39m
+    [90m 85|[39m     })[33m;[39m
+    [90m 86|[39m
+
+[31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯���⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯[22m[39m
+
+
+[2m Test Files [22m [1m[31m1 failed[39m[22m[2m | [22m[1m[32m1 passed[39m[22m[90m (2)[39m
+[2m      Tests [22m [1m[31m1 failed[39m[22m[2m | [22m[1m[32m19 passed[39m[22m[90m (20)[39m
+[2m   Start at [22m 22:26:34
+[2m   Duration [22m 1.52s[2m (transform 1.09s, setup 1.29s, import 222ms, tests 81ms, environment 1.18s)[22m
+
+[?25h

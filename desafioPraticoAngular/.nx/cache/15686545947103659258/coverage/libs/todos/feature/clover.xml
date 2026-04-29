@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<coverage generated="1777424161210" clover="3.2.0">
+  <project timestamp="1777424161210" name="All files">
+    <metrics statements="10" coveredstatements="2" conditionals="0" coveredconditionals="0" methods="3" coveredmethods="0" elements="13" coveredelements="2" complexity="0" loc="10" ncloc="10" packages="1" files="3" classes="3"/>
+    <file name="lista-todos.component.html" path="/Users/duka/ProjetosGitHub/TestAngular/desafioPraticoAngular/libs/todos/feature/src/lib/lista-todos.component.html">
+      <metrics statements="0" coveredstatements="0" conditionals="0" coveredconditionals="0" methods="0" coveredmethods="0"/>
+    </file>
+    <file name="lista-todos.component.scss" path="/Users/duka/ProjetosGitHub/TestAngular/desafioPraticoAngular/libs/todos/feature/src/lib/lista-todos.component.scss">
+      <metrics statements="0" coveredstatements="0" conditionals="0" coveredconditionals="0" methods="0" coveredmethods="0"/>
+    </file>
+    <file name="lista-todos.component.ts" path="/Users/duka/ProjetosGitHub/TestAngular/desafioPraticoAngular/libs/todos/feature/src/lib/lista-todos.component.ts">
+      <metrics statements="10" coveredstatements="2" conditionals="0" coveredconditionals="0" methods="3" coveredmethods="0"/>
+      <line num="14" count="1" type="stmt"/>
+      <line num="15" count="0" type="stmt"/>
+      <line num="16" count="0" type="stmt"/>
+      <line num="17" count="0" type="stmt"/>
+      <line num="18" count="0" type="stmt"/>
+      <line num="19" count="0" type="stmt"/>
+      <line num="21" count="0" type="stmt"/>
+      <line num="24" count="0" type="stmt"/>
+      <line num="27" count="0" type="stmt"/>
+      <line num="30" count="1" type="stmt"/>
+    </file>
+  </project>
+</coverage>

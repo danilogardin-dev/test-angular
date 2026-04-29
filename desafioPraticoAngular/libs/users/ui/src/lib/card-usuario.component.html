@@ -1,0 +1,22 @@
+<mat-card class="card-usuario" appearance="outlined">
+  <div class="card-usuario__content">
+    <mat-icon class="card-usuario__avatar">account_circle</mat-icon>
+
+    <div class="card-usuario__info">
+      <strong class="card-usuario__nome">{{ usuario().nome }}</strong>
+    </div>
+
+    <div class="card-usuario__email">
+      {{ usuario().email }}
+    </div>
+
+    <button
+      mat-icon-button
+      class="card-usuario__editar"
+      (click)="onEditar()"
+      aria-label="Editar usuário"
+    >
+      <mat-icon>edit</mat-icon>
+    </button>
+  </div>
+</mat-card>

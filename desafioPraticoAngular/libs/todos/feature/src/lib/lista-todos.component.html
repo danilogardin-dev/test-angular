@@ -1,0 +1,54 @@
+<div class="todos-container">
+  <header class="todos-header">
+    <h1>Lista de Tarefas</h1>
+    <button mat-flat-button color="primary" (click)="recarregar()">
+      <mat-icon>refresh</mat-icon>
+      Recarregar
+    </button>
+  </header>
+
+  @if (count$ | async; as count) {
+    <div class="todos-stats">
+      <mat-chip-set>
+        <mat-chip>Total: {{ count.total }}</mat-chip>
+        <mat-chip color="accent" highlighted>
+          Pendentes: {{ count.pendentes }}
+        </mat-chip>
+        <mat-chip color="primary" highlighted>
+          Concluídas: {{ count.concluidas }}
+        </mat-chip>
+      </mat-chip-set>
+    </div>
+  }
+
+  @if (loading$ | async) {
+    <div class="todos-loading">
+      <mat-spinner diameter="40"></mat-spinner>
+      <p>Carregando tarefas...</p>
+    </div>
+  } @else if (erro$ | async; as erro) {
+    <mat-card class="todos-erro">
+      <mat-card-content>
+        <mat-icon>error_outline</mat-icon>
+        <span>{{ erro }}</span>
+      </mat-card-content>
+    </mat-card>
+  } @else {
+    <div class="todos-list">
+      @for (todo of todos$ | async; track todo.id) {
+        <mat-card class="todo-card" [class.completo]="todo.completo">
+          <mat-card-content>
+            <mat-checkbox
+              [checked]="todo.completo"
+              (change)="toggle(todo.id)"
+            >
+              {{ todo.titulo }}
+            </mat-checkbox>
+          </mat-card-content>
+        </mat-card>
+      } @empty {
+        <p class="todos-empty">Nenhuma tarefa cadastrada.</p>
+      }
+    </div>
+  }
+</div>

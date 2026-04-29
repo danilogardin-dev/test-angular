@@ -1,0 +1,86 @@
+.modal-titulo {
+  font-weight: 500;
+  margin: 0;
+}
+
+.modal-conteudo {
+  padding-top: 1rem !important;
+  min-width: 900px;
+  max-width: 100%;
+}
+
+.modal-form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.modal-campo {
+  &--full {
+    width: 100%;
+  }
+
+  &--cpf {
+    flex: 1.5;
+  }
+
+  &--telefone {
+    flex: 1.5;
+  }
+
+  &--tipo {
+    flex: 1;
+  }
+}
+
+.modal-linha {
+  display: flex;
+  gap: 1rem;
+
+  > * {
+    min-width: 0;
+  }
+}
+
+.modal-aviso {
+  color: #1976d2;
+  font-style: italic;
+  font-size: 0.875rem;
+  margin: 1rem 0 1.5rem;
+}
+
+.modal-acoes {
+  padding: 0.75rem 1.5rem 1rem !important;
+  gap: 0.5rem;
+}
+
+// Tablet — relaxa o min-width
+@media (max-width: 1024px) {
+  .modal-conteudo {
+    min-width: 0;
+    width: 100%;
+  }
+}
+
+// Mobile — empilha tudo verticalmente
+@media (max-width: 700px) {
+  .modal-conteudo {
+    min-width: 0 !important;
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  .modal-linha {
+    flex-direction: column;
+    gap: 0;
+  }
+
+  .modal-linha > .modal-campo {
+    flex: 1 1 100%;
+    width: 100%;
+  }
+
+  .modal-aviso {
+    font-size: 0.8rem;
+  }
+}

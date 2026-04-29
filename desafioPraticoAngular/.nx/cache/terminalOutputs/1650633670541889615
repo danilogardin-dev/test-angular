@@ -1,0 +1,70 @@
+> nx run users-feature-list:test
+
+[?25l
+[1m[30m[46m RUN [49m[39m[22m [36mv4.1.5 [39m[90m/Users/duka/ProjetosGitHub/TestAngular/desafioPraticoAngular/libs/users/feature-list[39m
+      [2mCoverage enabled with [22m[33mv8[39m
+
+[?2026h
+[1m[33m ❯ [39m[22m[30m[46m users-feature-list [49m[39m src/lib/lista-usuarios.component.spec.ts[2m [queued][22m
+
+[2m Test Files [22m[1m[32m0 passed[39m[22m[90m (1)[39m
+[2m      Tests [22m[1m[32m0 passed[39m[22m[90m (0)[39m
+[2m   Start at [22m21:56:01
+[2m   Duration [22m403ms
+[?2026l[?2026h[K[1A[K[1A[K[1A[K[1A[K[1A[K[1A[K[1A[K
+[1m[33m ❯ [39m[22m[30m[46m users-feature-list [49m[39m src/lib/lista-usuarios.component.spec.ts[2m [queued][22m
+
+[2m Test Files [22m[1m[32m0 passed[39m[22m[90m (1)[39m
+[2m      Tests [22m[1m[32m0 passed[39m[22m[90m (0)[39m
+[2m   Start at [22m21:56:01
+[2m   Duration [22m917ms
+[?2026l[?2026h[K[1A[K[1A[K[1A[K[1A[K[1A[K[1A[K[1A[K
+[1m[33m ❯ [39m[22m[30m[46m users-feature-list [49m[39m src/lib/lista-usuarios.component.spec.ts[2m 0/4[22m
+
+[2m Test Files [22m[1m[32m0 passed[39m[22m[90m (1)[39m
+[2m      Tests [22m[1m[32m0 passed[39m[22m[90m (4)[39m
+[2m   Start at [22m21:56:01
+[2m   Duration [22m1.54s
+[?2026l[?2026h[K[1A[K[1A[K[1A[K[1A[K[1A[K[1A[K[1A[K
+[1m[33m ❯ [39m[22m[30m[46m users-feature-list [49m[39m src/lib/lista-usuarios.component.spec.ts[2m 1/4[22m
+
+[2m Test Files [22m[1m[32m0 passed[39m[22m[90m (1)[39m
+[2m      Tests [22m[1m[32m1 passed[39m[22m[90m (4)[39m
+[2m   Start at [22m21:56:01
+[2m   Duration [22m1.84s
+[?2026l[?2026h[K[1A[K[1A[K[1A[K[1A[K[1A[K[1A[K[1A[K
+[1m[33m ❯ [39m[22m[30m[46m users-feature-list [49m[39m src/lib/lista-usuarios.component.spec.ts[2m 2/4[22m
+
+[2m Test Files [22m[1m[32m0 passed[39m[22m[90m (1)[39m
+[2m      Tests [22m[1m[32m2 passed[39m[22m[90m (4)[39m
+[2m   Start at [22m21:56:01
+[2m   Duration [22m1.94s
+[?2026l[?2026h[K[1A[K[1A[K[1A[K[1A[K[1A[K[1A[K[1A[K
+[1m[33m ❯ [39m[22m[30m[46m users-feature-list [49m[39m src/lib/lista-usuarios.component.spec.ts[2m 3/4[22m
+
+[2m Test Files [22m[1m[32m0 passed[39m[22m[90m (1)[39m
+[2m      Tests [22m[1m[32m3 passed[39m[22m[90m (4)[39m
+[2m   Start at [22m21:56:01
+[2m   Duration [22m2.25s
+[?2026l[K[1A[K[1A[K[1A[K[1A[K[1A[K[1A[K[1A[K [32m✓[39m [30m[46m users-feature-list [49m[39m src/lib/lista-usuarios.component.spec.ts [2m([22m[2m4 tests[22m[2m)[22m[33m 704[2mms[22m[39m
+   [32m✓[39m ListaUsuariosComponent [2m(4)[22m
+     [32m✓[39m cria o componente[32m 200[2mms[22m[39m
+     [32m✓[39m chama store.carregar() no ngOnInit[32m 47[2mms[22m[39m
+     [33m[2m✓[22m[39m chama store.filtrar com debounce ao digitar [33m 407[2mms[22m[39m
+     [32m✓[39m chama store.mudarPagina quando paginação muda[32m 49[2mms[22m[39m
+
+[2m Test Files [22m [1m[32m1 passed[39m[22m[90m (1)[39m
+[2m      Tests [22m [1m[32m4 passed[39m[22m[90m (4)[39m
+[2m   Start at [22m 21:56:01
+[2m   Duration [22m 2.32s[2m (transform 572ms, setup 618ms, import 468ms, tests 704ms, environment 358ms)[22m
+
+[34m % [39m[2mCoverage report from [22m[33mv8[39m
+-------------------------------|---------|----------|---------|---------|-------------------
+File                           | % Stmts | % Branch | % Funcs | % Lines | Uncovered Line #s 
+-------------------------------|---------|----------|---------|---------|-------------------
+[33;1mAll files                     [0m | [33;1m  73.91[0m | [31;1m   16.66[0m | [33;1m     50[0m | [33;1m  72.72[0m | [31;1m                 [0m 
+ lista-usuarios.component.html |       0 |        0 |       0 |       0 | [31;1m                 [0m 
+ lista-usuarios.component.scss |       0 |        0 |       0 |       0 | [31;1m                 [0m 
+[33;1m lista-usuarios.component.ts  [0m | [33;1m  73.91[0m | [31;1m   16.66[0m | [33;1m     50[0m | [33;1m  72.72[0m | [31;1m39-42,48-63      [0m 
+-------------------------------|---------|----------|---------|---------|-------------------
+[?25h
